@@ -44,6 +44,19 @@ const EVENTS = [
     link: null
   },
   {
+    date: "2026-10-27",
+    label: "27–28 Ekim 2026",
+    titles: [
+      "STAR Akreditasyon Nevşehir Hacı Bektaş Veli Üniversitesi Akreditasyon Ziyareti"
+    ],
+    details: [
+      "STAR Akreditasyon Değerlemdirme Takımı",
+      "Takım Başkanı Bölüm Değerlendirme Ziyareti"
+    ],
+    location: "Nevşehir Hacı Bektaş Veli Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
+    link: null
+  },
+  {
     date: "2026-07-18",
     label: "18-19 July 2026",
     titles: [
