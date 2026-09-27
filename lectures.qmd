@@ -61,23 +61,23 @@ format: html
 
 Bireysel iş hukuku ve sosyal güvenlik hukuku hakkında bilgi sahibi olunmasını sağlamak, temel konularla ilgili ulusal düzenlemeleri ve mahkeme kararlarını tartışmak, mevzuattan ve/veya uygulamadan kaynaklanan sorunları, bu sorunların çözüm yollarının geniş bir bakış açısıyla ele alınabilmesini sağlamak.
 
-[📄 Ders İzlencesi](https://docs.google.com/document/d/1Sl-PUHicASzjeav04fWhsSV3qgTdrWXu/edit?usp=sharing&ouid=111610888896083868710&rtpof=true&sd=true){.syllabus-btn target="_blank"}
+[📄 Ders İzlencesi](https://drive.google.com/file/d/1ejpcqOlQpncUfMcs-Hfvfq1_AXwTiQBq/view?usp=sharing){.syllabus-btn target="_blank"}
 :::
 
 ::: {.course-card}
 ### 💻 MVU 123/111 – Ofis Programları-I
 
-Kelime işlemci programı araçlarını kullanarak evrak hazırlayabilmek, hesap tablosu programlarında veri girişi, analiz ve işlemler yapmak, sunum hazırlamak, yapay zeka araçları ile bütünleşik ofis programlarını kullanabilmek.
+Bu dersin amacı, Muhasebe ve Vergi Uygulamaları programı öğrencilerinin, muhasebe mesleğinin gerektirdiği yazılı ve dijital ofis işlemlerini etkin, doğru ve profesyonel biçimde yürütebilmeleri için gerekli olan Microsoft Office uygulamaları (Word, Excel, PowerPoint ve Office 365) bilgi ve becerilerini kazandırmaktır.
 
-[📄 Ders İzlencesi](https://drive.google.com/file/d/1gepDTVIT_kFsl1lLUmpkNIFNDkH9iYQS/view?usp=sharing){.syllabus-btn target="_blank"}
+[📄 Ders İzlencesi](https://drive.google.com/file/d/1I2dTajb2jkcgJEvlZtPe-DIoMYOj5oLj/view?usp=sharing){.syllabus-btn target="_blank"}
 :::
 
 ::: {.course-card}
 ### ⚠️ SEC 271 – İş Sağlığı ve Güvenliği
 
-Multidisipliner bir alan olan iş sağlığı ve güvenliğine ilişkin başlıca risklerin ve korunma yollarını öğrenmek, iş kazaları ve meslek hastalıklarına karşı alınabilecek önlemler hususunda yenilikçi yaklaşımların benimsenmek.
+Ders, öğrencinin çalışma ortamındaki tehlikeleri tanımasını, riskleri açıklamasını ve önleme ilkelerine uygun tedbirler önermesini amaçlar. İş kazaları ve meslek hastalıkları, güvenlik kültürü, risk değerlendirmesi, işveren ve çalışan yükümlülükleri ile fiziksel, kimyasal, biyolojik, ergonomik ve psikososyal riskler ele alınır.
 
-[📄 Ders İzlencesi](https://drive.google.com/file/d/1iLjIAgHRqq7h8xkyz7jj0Sk3W23cTcGG/view?usp=sharing){.syllabus-btn target="_blank"}
+[📄 Ders İzlencesi](https://drive.google.com/file/d/1bAjS4oNAMernLTzXx4B2uAXTbSaWGydw/view?usp=sharing){.syllabus-btn target="_blank"}
 :::
 
 :::
