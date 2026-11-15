@@ -24,6 +24,14 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
+      - name: Fetch current ORCID publications
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 30 \
+            -H 'Accept: application/json' \
+            https://pub.orcid.org/v3.0/0000-0003-3690-969X/works \
+            -o "$RUNNER_TEMP/orcid-publications.json"
+          jq -e '.group | type == "array"' "$RUNNER_TEMP/orcid-publications.json" > /dev/null
+          cp "$RUNNER_TEMP/orcid-publications.json" publications.json
       - name: Render site
         uses: quarto-dev/quarto-actions/render@v2
 
