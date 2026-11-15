@@ -55,10 +55,22 @@ img:hover { transform: none; }
   font: 400 1.12rem/1.2 var(--academic-display);
   letter-spacing: -.01em;
   margin-right: clamp(.3rem, 2vw, 1.7rem);
-  text-decoration-line: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: .2em;
+  text-decoration: none;
   white-space: nowrap;
+}
+#quarto-header .navbar-brand .navbar-title {
+  position: relative;
+  display: inline-block;
+  padding-block-end: .24rem;
+}
+#quarto-header .navbar-brand .navbar-title::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-end: 0;
+  inline-size: 100%;
+  block-size: 1px;
+  background: var(--academic-accent);
 }
 #quarto-header .navbar-nav { gap: clamp(.25rem, 1vw, .9rem); }
 #quarto-header :is(.nav-link, .dropdown-item) {
