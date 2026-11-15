@@ -25,9 +25,31 @@ async function loadPublications() {
       summaries.forEach(work => works.push(work));
     });
 
-    if (works.length === 0) {
-      container.innerHTML = "<p>Henüz yayın bulunamadı.</p>";
-      return;
+    // Keep the article visible until it appears in the ORCID feed.
+    const tourismArticleDOI = "10.1080/13683500.2026.2758099";
+    const tourismArticleTitle = "Challenging the seasonal disadvantage assumption: quality of working life in resort-based and urban tourism employment in Turkiye";
+    const normalizedTourismArticleTitle = normalizeText(tourismArticleTitle);
+    works = works.filter(work =>
+      getDOI(work) || normalizeText(work.title?.title?.value) !== normalizedTourismArticleTitle
+    );
+    if (!works.some(work => getDOI(work) === tourismArticleDOI)) {
+      works.push({
+        title: { title: { value: tourismArticleTitle } },
+        "journal-title": { value: "Current Issues in Tourism" },
+        "publication-date": {
+          year: { value: "2026" },
+          month: { value: "11" },
+          day: { value: "03" }
+        },
+        type: "journal-article",
+        "external-ids": {
+          "external-id": [{
+            "external-id-type": "doi",
+            "external-id-value": tourismArticleDOI
+          }]
+        },
+        url: { value: `https://www.tandfonline.com/doi/full/${tourismArticleDOI}` }
+      });
     }
 
     function normalizeText(str) {
