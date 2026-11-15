@@ -1,103 +1,97 @@
 ---
 title: "Contact"
+subtitle: "Research collaboration, academic inquiries and student advising"
+body-classes: academic-contact
 format:
   html:
-    toc: false
-    page-layout: full
+    css: contact.css
 ---
 
-## 📬 Contact Information
+```{=html}
+<section class="contact-email-banner" aria-labelledby="contact-academic-email">
+  <div>
+    <h2 id="contact-academic-email">Academic email</h2>
+    <p>Prof. Dr. Volkan IŞIK · Hacettepe University</p>
+  </div>
+  <a class="contact-email-link" href="mailto:volkani@hacettepe.edu.tr">volkani@hacettepe.edu.tr <span aria-hidden="true">↗</span></a>
+</section>
 
-::: {.contact-grid}
+<div class="contact-layout">
+  <section class="contact-message-pane" aria-labelledby="contact-message-heading">
+    <h2 id="contact-message-heading">Send a message</h2>
+    <p id="contact-form-help">The form opens a draft in your email app.</p>
+    <form id="contact-message-form" class="contact-message-form" action="mailto:volkani@hacettepe.edu.tr" method="post" enctype="text/plain" aria-describedby="contact-form-help">
+      <div class="contact-fields">
+        <div>
+          <label for="contact-name">Name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="contact-email">Email</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
+      <div>
+        <label for="contact-subject">Subject</label>
+        <input id="contact-subject" name="subject" type="text" required>
+      </div>
+      <div>
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="academic-button">Open email draft <span aria-hidden="true">↗</span></button>
+    </form>
+  </section>
 
-::: {.contact-card}
-### 📧 Email
+  <div class="contact-office-column">
+    <section class="contact-office-pane" aria-labelledby="contact-office-heading">
+      <h2 id="contact-office-heading">Office and appointments</h2>
+      <address>
+        <strong>Hacettepe University</strong><br>
+        Vocational School of Social Sciences<br>
+        Beytepe Campus, 06800 Ankara, Türkiye
+      </address>
+      <a class="academic-text-link" href="https://maps.google.com/?q=Hacettepe+University+Vocational+School+of+Social+Sciences">View campus on Google Maps <span aria-hidden="true">↗</span></a>
+      <dl class="contact-office-details">
+        <div>
+          <dt>Office phone</dt>
+          <dd><a href="tel:+903123116015;ext=129">+90 312 311 60 15 (ext. 129)</a></dd>
+        </div>
+        <div>
+          <dt>Office hours</dt>
+          <dd>Monday–Friday, 08:30–17:00</dd>
+        </div>
+        <div>
+          <dt>Student advising</dt>
+          <dd><a href="lectures.html#danismanlik">See advising hours on Teaching</a></dd>
+        </div>
+      </dl>
+      <p class="contact-appointment">For office visits, please arrange an appointment by email.</p>
+    </section>
 
-**Academic:** volkani@hacettepe.edu.tr
+    <section class="contact-other-channels" aria-labelledby="contact-channels-heading">
+      <h2 id="contact-channels-heading">Other ways to get in touch</h2>
+      <div class="contact-channel-links">
+        <a class="academic-text-link" href="https://wa.me/34600900949">WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="academic-text-link" href="https://www.linkedin.com/in/do%C3%A7-dr-volkan-%C4%B1%C5%9F%C4%B1k-79150bbb/">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div>
+</div>
 
-**Website:** volkanisiklab.com
-:::
-
-::: {.contact-card}
-### 📞 Phone
-
-**Office:** +90 312 311 60 15 - 129
-
-**School:** Vocational School of Social Sciences
-:::
-
-::: {.contact-card}
-### 📍 Office Address
-
-**Hacettepe University**  
-**Vocational School of Social Sciences**  
-Beytepe Campus, Ankara, Turkey
-
-[Google Maps](https://maps.google.com/?q=Hacettepe+University+Vocational+School+of+Social+Sciences){target="_blank"}
-:::
-
-::: {.contact-card}
-### 🕘 Office Hours
-**Office Days:** Monday to Friday: 08:30-17:00
-
-**Advising:** Wednesday 10:00 - 12:00
-
-**Other Visits:** By appointment
-:::
-
-:::
-
----
-
-## 💬 Contact Options
-
-For research collaboration, media inquiries, or general communication, you can use the following channels:
-
-::: {.contact-buttons}
-
-[📧 Send Email](mailto:volkani@hacettepe.edu.tr){.contact-btn .email}
-
-[💬 WhatsApp](https://wa.me/34600900949){.contact-btn .whatsapp}
-
-[🔗 LinkedIn](https://www.linkedin.com/in/do%C3%A7-dr-volkan-%C4%B1%C5%9F%C4%B1k-79150bbb/){.contact-btn .linkedin}
-
-:::
-
----
-
-## 🏢 Institution Information
-
-::: {.institution-info}
-
-Hacettepe University  
-Vocational School of Social Sciences
-Beytepe Campus  
-06800 Beytepe, Ankara, Turkey
-
-:::
-
----
-
-## 📅 Appointment
-
-I recommend scheduling in advance for one-on-one meetings, collaboration requests, or media inquiries.
-
-**For appointments:** volkani@hacettepe.edu.tr
-
-### Send a Message
-
-<form class="contact-form" onsubmit="event.preventDefault(); const name=document.getElementById('contact-name').value.trim(); const email=document.getElementById('contact-email').value.trim(); const subject=document.getElementById('contact-subject').value.trim(); const message=document.getElementById('contact-message').value.trim(); const body = 'Name: ' + encodeURIComponent(name) + '%0AEmail: ' + encodeURIComponent(email) + '%0A%0A' + encodeURIComponent(message); window.location.href='mailto:volkani@hacettepe.edu.tr?subject=' + encodeURIComponent(subject || 'Website Contact Form') + '&body=' + body;">
-  <label for="contact-name">Name</label>
-  <input id="contact-name" name="name" type="text" placeholder="Your name" required>
-
-  <label for="contact-email">Email</label>
-  <input id="contact-email" name="email" type="email" placeholder="your@email.com" required>
-
-  <label for="contact-subject">Subject</label>
-  <input id="contact-subject" name="subject" type="text" placeholder="Subject" required>
-
-  <label for="contact-message">Message</label>
-  <textarea id="contact-message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
-
-  <button type="submit" class="contact-submit">Send Email</button>
-</form>
+<script>
+const contactMessageForm = document.getElementById("contact-message-form");
+contactMessageForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const fields = new FormData(contactMessageForm);
+  const name = fields.get("name").trim();
+  const email = fields.get("email").trim();
+  const subject = fields.get("subject").trim();
+  const message = fields.get("message").trim();
+  const body = `Name: ${name}\r\nEmail: ${email}\r\n\r\n${message}`;
+  const draft = contactMessageForm.getAttribute("action") +
+    `?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = draft;
+});
+</script>
+```
