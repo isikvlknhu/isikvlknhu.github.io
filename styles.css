@@ -272,56 +272,6 @@ img:hover {
   background: #e2eaff;
 }
 
-/* --- NAVBAR --- */
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid #ececec;
-}
-
-.navbar-brand,
-.navbar-nav .nav-link {
-  font-weight: 600;
-}
-
-.navbar-nav .nav-link:hover {
-  color: #2d4ea2 !important;
-}
-
-.navbar-nav {
-  list-style: none;
-  padding-left: 0;
-  margin-bottom: 0;
-}
-
-.navbar-nav .nav-item {
-  list-style: none;
-}
-
-.navbar-collapse {
-  display: flex !important;
-  flex-basis: auto;
-}
-
-.navbar-nav a[href*="datalab"] {
-  color: #e11d48 !important;
-  font-weight: 600;
-  position: relative;
-}
-
-.navbar-nav a[href*="datalab"]::after {
-  content: "";
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: #e11d48;
-}
-
 /* --- SITE BACKGROUND --- */
 body {
   background: linear-gradient(180deg, #f8fafc 0%, #f3f6fb 100%);
@@ -479,9 +429,7 @@ h3 + p {
 
 /* --- CATEGORY BADGES --- */
 .quarto-listing .listing-category,
-.quarto-listing .listing-categories .listing-category,
-#listing-recent-posts .listing-category,
-#listing-recent-posts .listing-categories .listing-category {
+.quarto-listing .listing-categories .listing-category {
   display: inline-block;
   padding: 0.3rem 0.7rem;
   margin-right: 0.45rem;
@@ -497,16 +445,13 @@ h3 + p {
 }
 
 .quarto-listing .listing-category:hover,
-.quarto-listing .listing-categories .listing-category:hover,
-#listing-recent-posts .listing-category:hover,
-#listing-recent-posts .listing-categories .listing-category:hover {
+.quarto-listing .listing-categories .listing-category:hover {
   background: #e0ebff;
   color: #1d3f91 !important;
   text-decoration: none !important;
 }
 
-.quarto-listing .listing-categories,
-#listing-recent-posts .listing-categories {
+.quarto-listing .listing-categories {
   margin-top: 10px;
   margin-bottom: 6px;
 }
@@ -544,96 +489,6 @@ a.listing-category[href*="%C4%B0spanya%20Notlar%C4%B1"] {
   background: #ffeaea;
   color: #b42318 !important;
   border-color: #f4b4b4;
-}
-
-/* --- RECENT POSTS --- */
-#listing-recent-posts .listing-item {
-  margin-bottom: 18px;
-  border-bottom: none;
-}
-
-#listing-recent-posts .quarto-post {
-  position: relative;
-  display: block;
-  background: #f8fafc;
-  border: 1px solid #dbe3ef;
-  border-radius: 18px;
-  padding: 24px 30px 25px;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-#listing-recent-posts .quarto-post:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
-}
-
-#listing-recent-posts .listing-title {
-  margin: 8px 0 0;
-  font-size: 1.28rem;
-  line-height: 1.35;
-  font-weight: 600;
-  color: #243247;
-}
-
-#listing-recent-posts .new-badge {
-  display: none;
-}
-
-#listing-recent-posts .quarto-post:nth-child(-n + 3)::before {
-  content: "New!";
-  display: inline-block;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: #ee756d;
-  color: #ffffff;
-  font-size: 0.92rem;
-  font-weight: 800;
-  line-height: 1;
-  vertical-align: middle;
-  animation: new-badge-blink 1.1s steps(2, start) infinite;
-}
-
-#listing-recent-posts .metadata {
-  display: inline-block;
-  margin-left: 10px;
-  vertical-align: middle;
-}
-
-#listing-recent-posts .listing-date {
-  color: #243247;
-  font-size: 1.05rem;
-  font-weight: 500;
-}
-
-#listing-recent-posts .listing-date a {
-  color: inherit;
-}
-
-@keyframes new-badge-blink {
-  50% {
-    opacity: 0.25;
-  }
-}
-
-#listing-recent-posts .listing-description {
-  color: #4b5563;
-  line-height: 1.7;
-  font-size: 0.93rem;
-}
-
-#listing-recent-posts .listing-date {
-  color: #6b7280;
-  font-size: 0.88rem;
-  font-weight: 700;
-}
-
-#listing-recent-posts a {
-  text-decoration: none;
-}
-
-#listing-recent-posts a:hover {
-  text-decoration: none;
 }
 
 /* --- SINGLE BLOG POST --- */
@@ -679,10 +534,10 @@ a.listing-category[href*="%C4%B0spanya%20Notlar%C4%B1"] {
 }
 
 .blog-hero h1 {
-  font-size: clamp(2rem, 4vw, 3.2rem);
-  line-height: 1.15;
+  font-size: clamp(1.65rem, 1.35rem + 1.2vw, 2.25rem);
+  line-height: 1.22;
   margin: 0 0 14px;
-  font-weight: 800;
+  font-weight: 650;
 }
 
 .blog-subtitle {
@@ -1384,118 +1239,6 @@ td, th {
 
   .blog-post {
     padding: 0 16px 50px;
-  }
-}
-
-@media (min-width: 992px) {
-  .navbar-toggler {
-    display: none !important;
-  }
-
-  .navbar-collapse {
-    display: flex !important;
-  }
-
-  .navbar-nav {
-    display: flex !important;
-    flex-direction: row !important;
-    gap: 1rem;
-    align-items: center;
-  }
-}
-
-/* Mobile navbar */
-@media (max-width: 991.98px) {
-  .navbar-collapse {
-    display: none !important;
-  }
-
-  .navbar-collapse.show {
-    display: block !important;
-  }
-
-  .navbar-nav {
-    display: block !important;
-  }
-
-  .navbar-toggler {
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
-    z-index: 1101;
-    position: relative;
-  }
-
-  .navbar-collapse {
-    display: block !important;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 280px;
-    max-width: 82vw;
-    height: 100vh;
-    overflow-y: auto;
-    background: #ffffff;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
-    padding: 90px 24px 24px 24px;
-    z-index: 1100;
-    transform: translateX(-100%);
-    transition: transform 0.28s ease;
-  }
-
-  .navbar-collapse.show {
-    transform: translateX(0);
-  }
-
-  .navbar-nav {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 10px;
-    padding-left: 0;
-    margin: 0;
-    list-style: none;
-  }
-
-  .navbar-nav .nav-item {
-    width: 100%;
-    list-style: none;
-  }
-
-  .navbar-nav .nav-link {
-    display: block;
-    width: 100%;
-    padding: 10px 0;
-    font-size: 1.15rem;
-    font-weight: 600;
-  }
-
-  .navbar-brand {
-    position: relative;
-    z-index: 1101;
-  }
-
-  .navbar {
-    position: sticky;
-    top: 0;
-    z-index: 1090;
-    background: rgba(255, 255, 255, 0.96);
-    backdrop-filter: blur(8px);
-  }
-
-  .navbar-nav .nav-link:hover {
-    color: #2d4ea2 !important;
-  }
-
-  .navbar-collapse.show::before {
-    content: "Menu";
-    display: block;
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: #6b7280;
-    margin-bottom: 18px;
   }
 }
 

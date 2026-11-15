@@ -1,0 +1,184 @@
+.teaching-page #title-block-header {
+  margin-bottom: .9rem;
+}
+
+.teaching-page .teaching-intro {
+  margin-bottom: clamp(1.5rem, 3.5vw, 2.4rem);
+}
+
+.teaching-intro .teaching-term {
+  margin: 0 0 .15rem;
+  color: var(--academic-green);
+  font-weight: 700;
+}
+
+.teaching-intro .teaching-school {
+  margin: 0;
+  font-size: .92rem;
+}
+
+.teaching-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.teaching-schedule,
+.teaching-advising {
+  border-radius: .35rem;
+  padding: clamp(.95rem, 2.3vw, 1.55rem);
+}
+
+.teaching-schedule {
+  background: var(--academic-white);
+  border: 1px solid var(--academic-line);
+}
+
+.teaching-page :is(.teaching-schedule, .teaching-advising, .teaching-courses) h2 {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+
+.teaching-timetable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: .92rem;
+}
+
+.teaching-timetable thead th {
+  background: var(--academic-soft);
+  color: var(--academic-deep);
+  font-size: .8rem;
+  font-weight: 700;
+  text-align: start;
+}
+
+.teaching-timetable thead th:first-child { width: 29%; }
+.teaching-timetable thead th:last-child { width: 17%; }
+
+.teaching-timetable :is(th, td) {
+  padding: .64rem clamp(.25rem, 1.2vw, .75rem);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.teaching-timetable tbody th {
+  background: transparent;
+  color: var(--academic-ink);
+  font-weight: 650;
+}
+
+.teaching-timetable tbody tr + tr { border-top: 1px solid var(--academic-line); }
+
+.teaching-time,
+.teaching-code {
+  display: block;
+  color: var(--academic-muted);
+  font-size: .81rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  margin-top: .18rem;
+}
+
+.teaching-timetable a {
+  color: var(--academic-green);
+  text-decoration: underline;
+  text-decoration-color: #82968a;
+  text-underline-offset: .18em;
+}
+
+.teaching-advising {
+  background: var(--academic-deep);
+  color: var(--academic-white);
+}
+
+.teaching-page .teaching-advising h2,
+.teaching-advising .teaching-advising-time,
+.teaching-advising a { color: var(--academic-white); }
+
+.teaching-advising-time span {
+  color: #deeadf;
+  font-variant-numeric: tabular-nums;
+}
+
+.teaching-advising a {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+
+.teaching-advising a:hover { color: #f2c6ab; }
+.teaching-advising a:focus-visible { outline-color: #f2c6ab; }
+
+.teaching-courses {
+  margin-top: clamp(2rem, 5vw, 3.6rem);
+}
+
+.teaching-course {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .55rem clamp(.85rem, 3vw, 2rem);
+  border-top: 1px solid var(--academic-line);
+  padding-block: 1.15rem;
+  scroll-margin-top: 1rem;
+}
+
+.teaching-course:last-child { border-bottom: 1px solid var(--academic-line); }
+
+.teaching-course:target {
+  border-top-color: var(--academic-green);
+  background: var(--academic-soft);
+}
+
+.teaching-course-code {
+  width: fit-content;
+  padding: .25rem .45rem;
+  border-radius: .25rem;
+  background: var(--academic-soft);
+  color: var(--academic-green);
+  font-size: .78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.teaching-course-detail h3 { margin: 0 0 .3rem; }
+.teaching-course-detail p { margin: 0; max-width: 65ch; }
+
+.teaching-syllabus {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  border: 1px solid var(--academic-line);
+  border-radius: .25rem;
+  background: var(--academic-white);
+  padding: .4rem .7rem;
+  color: var(--academic-green);
+  font-size: .88rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.teaching-syllabus:hover { border-color: var(--academic-green); }
+
+@media (max-width: 780px) {
+  .teaching-overview { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .teaching-course { grid-template-columns: minmax(0, 1fr); }
+  .teaching-syllabus { justify-self: start; }
+}
+
+@media (max-width: 380px) {
+  .teaching-timetable thead th:last-child { width: 18%; }
+  .teaching-timetable { font-size: .85rem; }
+  .teaching-time { font-size: .74rem; }
+}

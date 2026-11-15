@@ -1,9 +1,15 @@
 ---
 title: "Blog"
+lang: tr
+body-classes: blog-archive-page
 listing:
+  id: blog-archive
   contents: blog
   sort: "date desc"
-  type: default
+  type: custom
+  template: _includes/home-blog.ejs.md
+  template-params:
+    archive: true
   fields: [title, date, categories, description]
   sort-ui: false
   filter-ui: true
@@ -14,11 +20,5 @@ listing:
 
 Sosyal girişimcilik, sosyal politika, emek piyasaları ve akademik çalışmalar üzerine notlarım.
 
-<hr>
-
-<h3>Newsletter Subscription</h3>
-
-<p>
-Stay updated with my latest research, blog posts, and insights on
-social entrepreneurship, social policy, and labor markets.
-</p>
+::: {#blog-archive}
+:::

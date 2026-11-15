@@ -3,7 +3,7 @@ title: "Data Lab"
 format: html
 ---
 
-Interactive tools for analysing labour market indicators, social economy trends, and occupational accident statistics.
+Explore labour market indicators and social economy trends through interactive charts.
 
 ::: {.tool-grid}
 
@@ -26,9 +26,9 @@ Interactive visualisations for cooperatives, social enterprises, and ecosystem i
 ::: {.tool-card}
 ### Occupational Accident Data
 
-Dynamic tools for accident trends, sectoral comparisons, and safety indicators.
+A planned tool for accident trends, sectoral comparisons, and safety indicators.
 
-[Open Tool](./occupational-accidents.html){.tool-link}
+[Project overview](./occupational-accidents.html){.tool-link}
 :::
 
 :::

@@ -108,5 +108,17 @@ format: html
 :::
 
 ::: {.section-shell}
-## 🎯 Research Areas
+## Research themes
+
+### Labour Economics {#labour-economics}
+
+I study entry into employment, vocational education and training, and the ways institutions support workers through labour market transitions.
+
+### Social Policy {#social-policy}
+
+My work on job quality, informality and occupational health and safety examines how working conditions vary across sectors and places.
+
+### Social Economy {#social-economy}
+
+I study how cooperatives and social enterprises operate, and how data and public policy can make their contribution to employment easier to assess.
 :::

@@ -1,83 +1,80 @@
 ---
-title: "Lectures"
-format: html
+title: "Teaching"
+lang: tr
+body-classes: teaching-page
+format:
+  html:
+    css: teaching.css
 ---
 
-## 2026–2027 Güz Dönemi Ders Programı
+```{=html}
+<section class="teaching-intro" aria-label="Dönem bilgisi">
+  <p class="teaching-term">2026–2027 Güz Dönemi</p>
+  <p class="teaching-school">Hacettepe Üniversitesi · Sosyal Bilimler Meslek Yüksekokulu</p>
+</section>
 
-::: {.schedule-wrapper}
+<div class="teaching-overview">
+  <section class="teaching-schedule" aria-labelledby="ders-programi">
+    <h2 id="ders-programi">Haftalık ders programı</h2>
+    <table class="teaching-timetable" aria-labelledby="ders-programi">
+      <thead>
+        <tr><th scope="col">Gün ve saat</th><th scope="col">Ders</th><th scope="col">Derslik</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Pazartesi <span class="teaching-time">13:40–16:30</span></th>
+          <td><a href="#mvu-123-111">Ofis Programları-I</a><span class="teaching-code">MVU 123/111</span></td>
+          <td>Z-05</td>
+        </tr>
+        <tr>
+          <th scope="row">Salı <span class="teaching-time">08:40–10:30</span></th>
+          <td><a href="#bya-207">İş ve Sosyal Güvenlik Hukuku</a><span class="teaching-code">BYA 207</span></td>
+          <td>205</td>
+        </tr>
+        <tr>
+          <th scope="row">Perşembe <span class="teaching-time">09:40–12:30</span></th>
+          <td><a href="#sec-271">İş Sağlığı ve Güvenliği</a><span class="teaching-code">SEC 271</span></td>
+          <td>Z-04</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
 
-::: {.day-card}
-### 📅 Pazartesi
-
-::: {.course-item}
-<span class="time">13:40–16:30</span>
-<div>
-<strong>MVU 123/111 – Ofis Programları-I</strong><br>
-<span class="location">Derslik Z-05</span>
+  <aside class="teaching-advising" aria-labelledby="danismanlik">
+    <h2 id="danismanlik">Danışmanlık saatleri</h2>
+    <p class="teaching-advising-time"><strong>Çarşamba</strong><br><span>09:00–11:00</span></p>
+    <a href="mailto:volkani@hacettepe.edu.tr">E-posta gönder <span aria-hidden="true">↗</span></a>
+  </aside>
 </div>
-:::
-:::
 
-::: {.day-card}
-### 📅 Salı
+<section class="teaching-courses" aria-labelledby="dersler">
+  <h2 id="dersler">Dersler ve izlenceler</h2>
 
-::: {.course-item}
-<span class="time">08:40–10:30</span>
-<div>
-<strong>BYA 207 – İş ve Sosyal Güvenlik Hukuku</strong><br>
-<span class="location">Derslik 205</span>
-</div>
-:::
-:::
+  <article id="mvu-123-111" class="teaching-course">
+    <span class="teaching-course-code">MVU 123/111</span>
+    <div class="teaching-course-detail">
+      <h3>Ofis Programları-I</h3>
+      <p>Muhasebe ve Vergi Uygulamaları öğrencileri, mesleki yazışma ve dijital ofis işlerinde Word, Excel, PowerPoint ve Office 365 kullanmayı öğrenir.</p>
+    </div>
+    <a class="teaching-syllabus" href="https://drive.google.com/file/d/1I2dTajb2jkcgJEvlZtPe-DIoMYOj5oLj/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Ofis Programları-I ders izlencesini yeni sekmede aç">Ders izlencesi <span aria-hidden="true">↗</span></a>
+  </article>
 
-::: {.day-card}
-### 📅 Perşembe
+  <article id="bya-207" class="teaching-course">
+    <span class="teaching-course-code">BYA 207</span>
+    <div class="teaching-course-detail">
+      <h3>İş ve Sosyal Güvenlik Hukuku</h3>
+      <p>Bireysel iş hukuku ve sosyal güvenlik hukuku, ulusal mevzuat ve mahkeme kararları üzerinden incelenir. Öğrenciler uygulamada karşılaşılan sorunları ve olası çözüm yollarını tartışır.</p>
+    </div>
+    <a class="teaching-syllabus" href="https://drive.google.com/file/d/1ejpcqOlQpncUfMcs-Hfvfq1_AXwTiQBq/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="İş ve Sosyal Güvenlik Hukuku ders izlencesini yeni sekmede aç">Ders izlencesi <span aria-hidden="true">↗</span></a>
+  </article>
 
-::: {.course-item}
-<span class="time">09:40–12:30</span>
-<div>
-<strong>SEC 271 – İş Sağlığı ve Güvenliği</strong><br>
-<span class="location">Derslik Z-04</span>
-</div>
-:::
-:::
-
-::: {.office-hours}
-### 🕘 Danışmanlık Saatleri
-
-**Gün:** Çarşamba  
-**Saat:** 09:00 – 11:00
-:::
-
----
-
-## Dersler
-
-::: {.course-cards}
-
-::: {.course-card}
-### 🚀 BYA 207 – İş ve Sosyal Güvenlik Hukuku
-
-Bireysel iş hukuku ve sosyal güvenlik hukuku hakkında bilgi sahibi olunmasını sağlamak, temel konularla ilgili ulusal düzenlemeleri ve mahkeme kararlarını tartışmak, mevzuattan ve/veya uygulamadan kaynaklanan sorunları, bu sorunların çözüm yollarının geniş bir bakış açısıyla ele alınabilmesini sağlamak.
-
-[📄 Ders İzlencesi](https://drive.google.com/file/d/1ejpcqOlQpncUfMcs-Hfvfq1_AXwTiQBq/view?usp=sharing){.syllabus-btn target="_blank"}
-:::
-
-::: {.course-card}
-### 💻 MVU 123/111 – Ofis Programları-I
-
-Bu dersin amacı, Muhasebe ve Vergi Uygulamaları programı öğrencilerinin, muhasebe mesleğinin gerektirdiği yazılı ve dijital ofis işlemlerini etkin, doğru ve profesyonel biçimde yürütebilmeleri için gerekli olan Microsoft Office uygulamaları (Word, Excel, PowerPoint ve Office 365) bilgi ve becerilerini kazandırmaktır.
-
-[📄 Ders İzlencesi](https://drive.google.com/file/d/1I2dTajb2jkcgJEvlZtPe-DIoMYOj5oLj/view?usp=sharing){.syllabus-btn target="_blank"}
-:::
-
-::: {.course-card}
-### ⚠️ SEC 271 – İş Sağlığı ve Güvenliği
-
-Ders, öğrencinin çalışma ortamındaki tehlikeleri tanımasını, riskleri açıklamasını ve önleme ilkelerine uygun tedbirler önermesini amaçlar. İş kazaları ve meslek hastalıkları, güvenlik kültürü, risk değerlendirmesi, işveren ve çalışan yükümlülükleri ile fiziksel, kimyasal, biyolojik, ergonomik ve psikososyal riskler ele alınır.
-
-[📄 Ders İzlencesi](https://drive.google.com/file/d/1bAjS4oNAMernLTzXx4B2uAXTbSaWGydw/view?usp=sharing){.syllabus-btn target="_blank"}
-:::
-
-:::
+  <article id="sec-271" class="teaching-course">
+    <span class="teaching-course-code">SEC 271</span>
+    <div class="teaching-course-detail">
+      <h3>İş Sağlığı ve Güvenliği</h3>
+      <p>Öğrenciler işyerindeki tehlikeleri tanımayı, riskleri değerlendirmeyi ve önleyici tedbir önermeyi öğrenir. Derste iş kazaları, meslek hastalıkları, güvenlik kültürü ve işveren ile çalışanların yükümlülükleri ele alınır.</p>
+    </div>
+    <a class="teaching-syllabus" href="https://drive.google.com/file/d/1bAjS4oNAMernLTzXx4B2uAXTbSaWGydw/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="İş Sağlığı ve Güvenliği ders izlencesini yeni sekmede aç">Ders izlencesi <span aria-hidden="true">↗</span></a>
+  </article>
+</section>
+```

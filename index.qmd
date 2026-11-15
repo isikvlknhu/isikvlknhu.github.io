@@ -1,83 +1,96 @@
 ---
-title: ""
-format: html
+title: "Volkan Işık"
+pagetitle: "Volkan Işık | Labour Economics and Social Policy"
+body-classes: academic-home
 listing:
   - id: recent-posts
     contents: blog
     sort: "date desc"
-    type: default
-    fields: [title, date]
-    max-items: 5
+    type: custom
+    template: _includes/home-blog.ejs.md
+    fields: [title, date, categories, description]
+    max-items: 3
     sort-ui: false
     filter-ui: false
 ---
 
-::: {.hero-section}
-<script>
-function translateToTurkish() {
-  const currentUrl = encodeURIComponent(window.location.href);
-  const translateUrl = "https://translate.google.com/translate?sl=auto&tl=tr&u=" + currentUrl;
-  window.open(translateUrl, "_blank");
-}
-</script>
-::: {.hero-image}
-![](images/profile.jpg){alt="Volkan Işık"}
-:::
+```{=html}
+<section class="academic-hero" aria-labelledby="home-title">
+  <div class="academic-intro">
+    <p class="academic-kicker"><span></span> Academic profile</p>
+    <h1 id="home-title">Prof. Dr. Volkan IŞIK</h1>
+    <p class="academic-affiliation">Hacettepe University <span aria-hidden="true">·</span> Ankara, Türkiye</p>
+    <p class="academic-lede">I study how labour markets and social policy shape working lives, with a focus on job quality, labour market transitions and the social economy.</p>
+    <div class="academic-actions">
+      <a class="academic-button" href="publications.html">View publications <span aria-hidden="true">↗</span></a>
+      <a class="academic-button academic-button-outline" href="cv.html">Academic CV</a>
+    </div>
+    <div class="academic-profiles">
+      <a href="https://orcid.org/0000-0003-3690-969X">ORCID</a>
+      <a href="https://www.webofscience.com/wos/author/record/ADT-9246-2022">Web of Science</a>
+      <a href="https://avesis.hacettepe.edu.tr/volkani">AVESIS</a>
+    </div>
+  </div>
+  <figure class="academic-portrait">
+    <img src="images/profile.jpg" width="1536" height="1024" fetchpriority="high" alt="Volkan Işık">
+    <figcaption><span>Vocational School of Social Sciences</span><span>Hacettepe University</span></figcaption>
+  </figure>
+</section>
 
-::: {.hero-content}
+<section class="home-section" aria-labelledby="research-themes">
+  <div class="home-section-head">
+    <h2 id="research-themes">Research themes</h2>
+    <a class="academic-text-link" href="research.html">Research projects <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="theme-grid">
+    <a class="theme-card" href="research.html#labour-economics">
+      <span class="theme-arrow" aria-hidden="true">↗</span><h3>Labour Economics</h3><p>Employment, skills and the transition from education to work.</p>
+    </a>
+    <a class="theme-card" href="research.html#social-policy">
+      <span class="theme-arrow" aria-hidden="true">↗</span><h3>Social Policy</h3><p>Job quality, working conditions and occupational health and safety.</p>
+    </a>
+    <a class="theme-card" href="research.html#social-economy">
+      <span class="theme-arrow" aria-hidden="true">↗</span><h3>Social Economy</h3><p>Social entrepreneurship, cooperatives and the institutions that support them.</p>
+    </a>
+  </div>
+</section>
 
-# Prof. Dr. Volkan IŞIK
+<section class="home-section home-publications" aria-labelledby="selected-publications">
+  <div class="home-section-head">
+    <h2 id="selected-publications">Selected publications</h2>
+    <a class="academic-text-link" href="publications.html">Full publication list <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="selected-papers">
+    <article class="paper-feature">
+      <p class="paper-meta"><span data-journal-name>Current Issues in Tourism</span><span class="paper-year">2026</span></p>
+      <h3>Quality of working life in resort-based and urban tourism</h3>
+      <p>Survey evidence from tourism employees in Antalya and Ankara challenges the assumption that resort-based work is disadvantaged across all dimensions.</p>
+      <a class="academic-text-link" href="https://doi.org/10.1080/13683500.2026.2758099">Read article <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="paper-feature">
+      <p class="paper-meta"><span data-journal-name>SAGE Open</span><span class="paper-year">2025</span></p>
+      <h3>Support mechanisms and vocational graduates’ transition to work</h3>
+      <p>A study of how support mechanisms shape the move from vocational education into employment in Türkiye.</p>
+      <a class="academic-text-link" href="https://doi.org/10.1177/21582440251375206">Read article <span aria-hidden="true">↗</span></a>
+    </article>
+  </div>
+</section>
 
-::: {.name-subtitle}
-Professor
-:::
+<section class="home-section home-resources" aria-labelledby="updates-heading">
+  <div class="home-section-head">
+    <h2 id="updates-heading">From the blog</h2>
+    <a class="academic-text-link" href="blog.html">All posts <span aria-hidden="true">↗</span></a>
+  </div>
 
-::: {.hero-subtitle}
-Labour Economics | Social Policy | Social Entrepreneurship
-:::
-
-::: {.hero-affiliation}
-Hacettepe University  
-Vocational School of Social Sciences
-:::
-
-::: {.hero-email}
-📧 volkani@hacettepe.edu.tr
-<span class="contact-info">📞 Office: +90 312 311 60 15 - 129</span>  
-<span class="contact-info">💬 [ Message Me on WhatsApp ](https://wa.me/34600900949)</span>
-:::
-
-::: {.hero-links}
-[LinkedIn](https://www.linkedin.com/in/do%C3%A7-dr-volkan-%C4%B1%C5%9F%C4%B1k-79150bbb/){target="_blank" .hero-link-chip}
-[Twitter](https://x.com/volkannisik){target="_blank" .hero-link-chip}
-[Avesis](https://avesis.hacettepe.edu.tr/volkani){target="_blank" .hero-link-chip}
-[Web of Science](https://www.webofscience.com/wos/author/record/ADT-9246-2022){target="_blank" .hero-link-chip}
-[ORCID](https://orcid.org/0000-0003-3690-969X){target="_blank" .hero-link-chip}
-:::
-
-::: {.hero-buttons}
-[View CV](./cv.html){.main-btn}
-[Publications](./publications.html){.secondary-btn}
-:::
-
-:::
-:::
-
-## 📝 Recent Posts
+```
 
 ::: {#recent-posts}
 :::
 
-<div id="no-posts-msg" style="display:none; color:#6b7280; font-style:italic;">No posts yet — check back soon.</div>
+```{=html}
+</section>
+```
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const listing = document.getElementById("recent-posts");
-  const msg = document.getElementById("no-posts-msg");
-  if (listing && msg) {
-    const items = listing.querySelectorAll(".quarto-post, .listing-item");
-    if (items.length === 0) msg.style.display = "block";
-  }
-});
-</script>
-<!-- test -->
+```{=html}
+<script src="journal-indexes.js"></script>
+```

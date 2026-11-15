@@ -1,11 +1,19 @@
 ---
 title: "Research Publications"
-subtitle: "Web of Science (SSCI & AHCI), Scopus, ESCI and TR-Dizin Indexed Publications"
+subtitle: "Journal articles, books and other research outputs"
 format: html
 ---
 
-<div id="pub-list"><div class="pub-loading">⏳ Loading publications from ORCID…</div></div>
+<p class="pub-index-note">Journal labels show verified indexing and, where available, the best JIF quartile. Select a label for its source and hover for the quartile year and category.</p>
 
+<div id="pub-controls" class="pub-controls" hidden>
+  <label for="pub-search">Search publications</label>
+  <input id="pub-search" type="search" placeholder="Title, journal, index, year or DOI" aria-controls="pub-list">
+  <p id="pub-results" class="pub-results" aria-live="polite"></p>
+</div>
+<div id="pub-list"><div class="pub-loading" role="status">Loading publications from ORCID…</div></div>
+
+<script src="journal-indexes.js"></script>
 <script>
 async function loadPublications() {
   const container = document.getElementById("pub-list");
@@ -33,6 +41,7 @@ async function loadPublications() {
     function normalizeText(str) {
       return (str || "")
         .toLowerCase()
+        .replace(/ı/g, "i")
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")   // aksanları temizle
         .replace(/&/g, "and")
@@ -45,7 +54,8 @@ async function loadPublications() {
       const extIds = work["external-ids"]?.["external-id"] || [];
       for (const id of extIds) {
         const idType = (id["external-id-type"] || "").toLowerCase();
-        const idValue = (id["external-id-value"] || "").trim().toLowerCase();
+        const idValue = (id["external-id-value"] || "").trim().toLowerCase()
+          .replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/, "");
         if (idType === "doi" && idValue) {
           return idValue;
         }
@@ -112,7 +122,6 @@ async function loadPublications() {
 
     works.forEach(work => {
       const rawTitle = work.title?.title?.value || "";
-      const normalizedTitle = normalizeText(rawTitle);
       const signature = titleSignature(rawTitle);
       const doi = getDOI(work);
 
@@ -214,9 +223,9 @@ async function loadPublications() {
       const doiAttr = doi ? `data-doi="${doi}"` : "";
 
       return `
-        <div class="pub-item" ${doiAttr}>
+        <article class="pub-item" ${doiAttr}>
           <div class="pub-title">${title}</div>
-          ${journal ? `<div class="pub-journal">${journal}</div>` : ""}
+          ${journal ? `<div class="pub-journal"><span ${work.type === "journal-article" ? "data-journal-name" : ""}>${journal}</span></div>` : ""}
           <div class="pub-meta">
             ${year ? `<span class="pub-badge">${year}</span>` : ""}
             ${type ? `<span class="pub-badge pub-badge-light">${type}</span>` : ""}
@@ -226,7 +235,7 @@ async function loadPublications() {
             ${doiLink}
             ${recordLink}
           </div>
-        </div>
+        </article>
       `;
     }
 
@@ -235,15 +244,51 @@ async function loadPublications() {
     Object.entries(categorized).forEach(([sectionTitle, items]) => {
       if (items.length === 0) return;
 
-      html += `<h2 class="pub-section-title">${sectionTitle}</h2>`;
+      html += `<section class="pub-section"><h2 class="pub-section-title">${sectionTitle}</h2>`;
       html += `<div class="pub-wrapper">`;
       items.forEach(work => {
         html += renderWork(work);
       });
-      html += `</div>`;
+      html += `</div></section>`;
     });
 
     container.innerHTML = html;
+    if (typeof addJournalIndexLabels === "function") addJournalIndexLabels(container);
+    const search = document.getElementById("pub-search");
+    const results = document.getElementById("pub-results");
+    const sections = Array.from(container.querySelectorAll(".pub-section"), section => ({
+      section,
+      items: Array.from(section.querySelectorAll(".pub-item"), item => ({
+        item,
+        keywords: normalizeText([
+          item.querySelector(".pub-title").textContent,
+          item.querySelector(".pub-journal > span")?.textContent,
+          item.querySelector(".journal-index-label")?.textContent,
+          item.querySelector(".pub-meta > .pub-badge")?.textContent,
+          item.dataset.doi
+        ].join(" "))
+      }))
+    }));
+
+    function filterPublications() {
+      const query = normalizeText(search.value);
+      let count = 0;
+      sections.forEach(({ section, items }) => {
+        let visible = 0;
+        items.forEach(({ item, keywords }) => {
+          item.hidden = !keywords.includes(query);
+          if (!item.hidden) visible += 1;
+        });
+        section.hidden = visible === 0;
+        count += visible;
+      });
+      results.textContent = count === 0 ? "No matching publications."
+        : `${count} publication${count === 1 ? "" : "s"}`;
+    }
+
+    search.addEventListener("input", filterPublications);
+    filterPublications();
+    document.getElementById("pub-controls").hidden = false;
 
     // Fetch citation counts from CrossRef for all DOIs
     fetchCitationCounts();

@@ -4,6 +4,10 @@ date: 2026-10-18
 categories:
   - Sosyal Politika
 description: "2026 Sosyal Politika Ödülleri – Makale Kategorisinde En İyi Makale Ödülü."
+homepage-title: "2026 Sosyal Politika Ödülleri’nde En İyi Makale Ödülü"
+homepage-description: "Mesleki eğitimden işgücü piyasasına geçişi inceleyen ortak çalışma ödüle layık görüldü."
+homepage-image: "images/sosyal-politika-odulleri-2026.jpg"
+homepage-image-alt: "2026 Sosyal Politika Ödülleri töreninden bir kare"
 format: html
 ---
 
@@ -15,4 +19,4 @@ Türk ve Suriyeli mesleki ve teknik ortaöğretim öğrencileri ve mezunlarını
 
 ![](../images/sosyal-politika-odulleri-2026.jpg){fig-alt="2026 Sosyal Politika Ödülleri ödül töreninden fotoğraf" fig-align="center" width="650"}
 
-[Ana sayfaya dön →](../index.qmd#recent-posts)
+[Ana sayfaya dön →](../index.qmd#updates-heading)
