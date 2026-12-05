@@ -483,3 +483,19 @@ th { background-color: var(--academic-green); }
   color: var(--academic-green);
 }
 .blog-archive-page .quarto-listing-filter .form-control { border-color: var(--academic-line); }
+
+/* --- Polish --- */
+footer.footer .nav-footer {
+  padding-inline: max(clamp(20px, 5vw, 62px), calc((100% - 1220px) / 2 + clamp(20px, 5vw, 62px)));
+}
+.theme-card, .home-blog-card, .home-blog-featured, .pub-item {
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.theme-card:hover, .home-blog-card:hover, .home-blog-featured:hover, .pub-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(17, 55, 46, .10);
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-card, .home-blog-card, .home-blog-featured, .pub-item { transition: none; }
+  .theme-card:hover, .home-blog-card:hover, .home-blog-featured:hover, .pub-item:hover { transform: none; }
+}
