@@ -1,87 +1,74 @@
 ---
 title: "Volkan Işık"
 pagetitle: "Volkan Işık | Labour Economics and Social Policy"
-body-classes: academic-home
+description: "Academic website of Professor Volkan Işık at Hacettepe University. Research on labour markets, working conditions and the social economy."
+body-classes: academic-home editorial-home
+resources:
+  - images/editorial-portrait.webp
+format:
+  html:
+    css: [fonts/fonts.css, styles.css, academic.css, home-editorial.css]
 listing:
   - id: recent-posts
     contents: blog
     sort: "date desc"
     type: custom
-    template: _includes/home-blog.ejs.md
-    fields: [title, date, categories, description]
+    template: _includes/editorial-home-blog.ejs.md
+    fields: [title, date, lang]
     max-items: 3
     sort-ui: false
     filter-ui: false
 ---
 
 ```{=html}
-<section class="academic-hero" aria-labelledby="home-title">
-  <div class="academic-intro">
-    <p class="academic-kicker"><span></span> Academic profile</p>
-    <h1 id="home-title">Prof. Dr. Volkan IŞIK</h1>
-    <p class="academic-affiliation">Hacettepe University <span aria-hidden="true">·</span> Ankara, Türkiye</p>
-    <p class="academic-lede">I study how labour markets and social policy shape working lives, with a focus on job quality, labour market transitions and the social economy.</p>
-    <div class="academic-actions">
-      <a class="academic-button" href="publications.html">View publications <span aria-hidden="true">↗</span></a>
-      <a class="academic-button academic-button-outline" href="cv.html">Academic CV</a>
-    </div>
-    <div class="academic-profiles">
-      <a href="https://orcid.org/0000-0003-3690-969X">ORCID</a>
-      <a href="https://www.webofscience.com/wos/author/record/ADT-9246-2022">Web of Science</a>
-      <a href="https://avesis.hacettepe.edu.tr/volkani">AVESIS</a>
+<header class="mast" role="banner">
+  <div class="wrap mast-inner">
+    <a class="wordmark" href="#main" aria-label="Volkan Işık, home">Volkan Işık<span>Academic website</span></a>
+    <div class="mast-tools">
+    <nav class="wide-nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="lectures.html">Teaching</a><a href="#lab">Data Lab</a><a href="#insights">Insights</a><a class="contact-link" href="contact.html">Contact</a></nav>
+    <details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="lectures.html">Teaching</a><a href="#lab">Data Lab</a><a href="#insights">Insights</a><a href="contact.html">Contact</a></nav></details>
+    <div class="search-slot"></div>
     </div>
   </div>
-  <figure class="academic-portrait">
-    <img src="images/profile.jpg" width="1536" height="1024" fetchpriority="high" alt="Volkan Işık">
-    <figcaption><span>Vocational School of Social Sciences</span><span>Hacettepe University</span></figcaption>
-  </figure>
-</section>
-
-<section class="home-section" aria-labelledby="research-themes">
-  <div class="home-section-head">
-    <h2 id="research-themes">Research themes</h2>
-    <a class="academic-text-link" href="research.html">Research projects <span aria-hidden="true">↗</span></a>
+</header>
+<div id="main" tabindex="-1">
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><span aria-hidden="true"></span> Hacettepe University</p>
+    <h1 id="hero-title">Prof.Dr. Volkan Işık</h1>
+    <p class="hero-subtitle">Labour economics, social policy<br class="hero-break"> and the social economy</p>
+    <p class="intro">I study how people enter the labour market, what shapes the quality of their working lives, and how policy and the social economy can improve them.</p>
+    <div class="actions"><a class="button primary" href="#publications">Selected publications</a><a class="button outline" href="cv.html">Academic CV</a></div>
+    <ul class="profiles" aria-label="Academic profiles"><li><a href="https://orcid.org/0000-0003-3690-969X">ORCID</a></li><li><a href="https://www.webofscience.com/wos/author/record/ADT-9246-2022">Web of Science</a></li><li><a href="https://avesis.hacettepe.edu.tr/volkani">AVESIS</a></li></ul>
   </div>
-  <div class="theme-grid">
-    <a class="theme-card" href="research.html#labour-economics">
-      <span class="theme-arrow" aria-hidden="true">↗</span><h3>Labour Economics</h3><p>Employment, skills and the transition from education to work.</p>
-    </a>
-    <a class="theme-card" href="research.html#social-policy">
-      <span class="theme-arrow" aria-hidden="true">↗</span><h3>Social Policy</h3><p>Job quality, working conditions and occupational health and safety.</p>
-    </a>
-    <a class="theme-card" href="research.html#social-economy">
-      <span class="theme-arrow" aria-hidden="true">↗</span><h3>Social Economy</h3><p>Social entrepreneurship, cooperatives and the institutions that support them.</p>
-    </a>
+  <figure class="portrait"><img src="images/editorial-portrait.webp" alt="Professor Volkan Işık" width="1050" height="700" fetchpriority="high"><figcaption><span>Vocational School of Social Sciences</span><span>Ankara, Türkiye</span></figcaption></figure>
+</section>
+<section class="research wrap section" id="research" aria-labelledby="research-title">
+  <div class="section-head"><div><p class="eyebrow">Areas of research</p><h2 id="research-title">Research themes</h2></div><a class="text-link" href="research.html">View research projects</a></div>
+  <div class="themes">
+    <article><h3><a href="research.html#labour-economics">Labour economics</a></h3><p>Employment, skills and the transition from education to work.</p></article>
+    <article><h3><a href="research.html#social-policy">Social policy</a></h3><p>Job quality, working conditions, and occupational health and safety.</p></article>
+    <article><h3><a href="research.html#social-economy">Social economy</a></h3><p>Social enterprises, cooperatives and the institutions that support them.</p></article>
   </div>
 </section>
-
-<section class="home-section home-publications" aria-labelledby="selected-publications">
-  <div class="home-section-head">
-    <h2 id="selected-publications">Selected publications</h2>
-    <a class="academic-text-link" href="publications.html">Full publication list <span aria-hidden="true">↗</span></a>
-  </div>
-  <div class="selected-papers">
-    <article class="paper-feature">
-      <p class="paper-meta"><span data-journal-name>Current Issues in Tourism</span><span class="paper-year">2026</span></p>
-      <h3>Quality of working life in resort-based and urban tourism</h3>
-      <p>Survey evidence from tourism employees in Antalya and Ankara challenges the assumption that resort-based work is disadvantaged across all dimensions.</p>
-      <a class="academic-text-link" href="https://doi.org/10.1080/13683500.2026.2758099">Read article <span aria-hidden="true">↗</span></a>
-    </article>
-    <article class="paper-feature">
-      <p class="paper-meta"><span data-journal-name>SAGE Open</span><span class="paper-year">2025</span></p>
-      <h3>Support mechanisms and vocational graduates’ transition to work</h3>
-      <p>A study of how support mechanisms shape the move from vocational education into employment in Türkiye.</p>
-      <a class="academic-text-link" href="https://doi.org/10.1177/21582440251375206">Read article <span aria-hidden="true">↗</span></a>
-    </article>
+<section class="publication-band section" id="publications" aria-labelledby="publication-title">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Peer-reviewed research</p><h2 id="publication-title">Selected publications</h2></div><a class="text-link" href="publications.html">Full publication list</a></div>
+    <div class="papers">
+      <article><p class="journal">Current Issues in Tourism <span>2026</span></p><div><h3><a href="https://doi.org/10.1080/13683500.2026.2758099">Quality of working life in resort-based and urban tourism</a></h3><p>Survey evidence from Antalya and Ankara challenges the assumption that resort-based work is worse across all dimensions of job quality.</p></div></article>
+      <article><p class="journal">Safety and Health at Work <span>2026</span></p><div><h3><a href="https://doi.org/10.1016/j.shaw.2026.08.006">Fatal occupational injuries in cross-national perspective</a></h3><p>A comparison of fatal occupational injuries across 46 countries from 2008 to 2024.</p></div></article>
+      <article><p class="journal">SAGE Open <span>2025</span></p><div><h3><a href="https://doi.org/10.1177/21582440251375206">Support mechanisms and vocational graduates’ transition to work</a></h3><p>How schools, employers and support services shape the move from vocational education into employment in Türkiye.</p></div></article>
+    </div>
   </div>
 </section>
-
-<section class="home-section home-resources" aria-labelledby="updates-heading">
-  <div class="home-section-head">
-    <h2 id="updates-heading">From the blog</h2>
-    <a class="academic-text-link" href="blog.html">All posts <span aria-hidden="true">↗</span></a>
+<section class="wrap section" id="lab" aria-labelledby="lab-title">
+  <div class="lab-panel">
+    <div><p class="eyebrow">Explore the evidence</p><h2 id="lab-title">Data Lab</h2><p>Explore indicators on employment, workplace safety and the social economy.</p><a class="button lab-button" href="datalab.html">Open Data Lab</a></div>
+    <nav aria-label="Data Lab collections"><a href="labour-market.html">Labour market data</a><a href="occupational-accidents.html">Occupational accident data</a><a href="social-economy.html">Social economy data</a></nav>
   </div>
-
+</section>
+<section class="wrap section insights" id="insights" aria-labelledby="insights-title">
+  <div class="section-head"><div><p class="eyebrow">Beyond the journal</p><h2 id="insights-title">Insights</h2></div><nav aria-label="Insights sections"><a class="text-link" href="blog.html">All posts</a><a class="text-link" href="podcasts.html">Podcasts</a><a class="text-link" href="events.html">Events</a></nav></div>
 ```
 
 ::: {#recent-posts}
@@ -89,8 +76,7 @@ listing:
 
 ```{=html}
 </section>
-```
-
-```{=html}
-<script src="journal-indexes.js"></script>
+</div>
+<footer class="footer"><div class="wrap"><p><strong>Volkan Işık</strong> · Hacettepe University</p><nav aria-label="Site information"><a href="contact.html">Get in touch</a><a href="about.html">About</a><a href="blog.xml">RSS</a><a href="https://translate.google.com/translate?sl=auto&amp;tl=tr&amp;u=https://volkanisiklab.com" lang="tr">Türkçe</a></nav></div></footer>
+<script>const slot=document.querySelector(".search-slot");const search=document.getElementById("quarto-search");if(slot&&search)slot.append(search);const m=document.querySelector('.mobile-nav');m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.open=false}));m.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}});</script>
 ```
