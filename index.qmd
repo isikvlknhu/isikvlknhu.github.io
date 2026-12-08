@@ -55,10 +55,11 @@ listing:
   <div class="wrap">
     <div class="section-head"><div><p class="eyebrow">Peer-reviewed research</p><h2 id="publication-title">Selected publications</h2></div><a class="text-link" href="publications.html">Full publication list</a></div>
     <div class="papers">
-      <article><p class="journal">Current Issues in Tourism <span>2026</span></p><div><h3><a href="https://doi.org/10.1080/13683500.2026.2758099">Quality of working life in resort-based and urban tourism</a></h3><p>Survey evidence from Antalya and Ankara challenges the assumption that resort-based work is worse across all dimensions of job quality.</p></div></article>
-      <article><p class="journal">Safety and Health at Work <span>2026</span></p><div><h3><a href="https://doi.org/10.1016/j.shaw.2026.08.006">Fatal occupational injuries in cross-national perspective</a></h3><p>A comparison of fatal occupational injuries across 46 countries from 2008 to 2024.</p></div></article>
-      <article><p class="journal">SAGE Open <span>2025</span></p><div><h3><a href="https://doi.org/10.1177/21582440251375206">Support mechanisms and vocational graduates’ transition to work</a></h3><p>How schools, employers and support services shape the move from vocational education into employment in Türkiye.</p></div></article>
+      <article><p class="journal">Current Issues in Tourism <span class="journal-index" title="2025 JIF quartile: Hospitality, Leisure, Sport &amp; Tourism">SSCI Q1</span><span class="journal-year">2026</span></p><div><h3><a href="https://doi.org/10.1080/13683500.2026.2758099">Quality of working life in resort-based and urban tourism</a></h3><p>Survey evidence from Antalya and Ankara challenges the assumption that resort-based work is worse across all dimensions of job quality.</p></div></article>
+      <article><p class="journal">Safety and Health at Work <span class="journal-index" title="2025 JIF quartile: Public, Environmental &amp; Occupational Health; also indexed in SCIE">SSCI Q2</span><span class="journal-year">2026</span></p><div><h3><a href="https://doi.org/10.1016/j.shaw.2026.08.006">Fatal occupational injuries in cross-national perspective</a></h3><p>A comparison of fatal occupational injuries across 46 countries from 2008 to 2024.</p></div></article>
+      <article><p class="journal">SAGE Open <span class="journal-index" title="2025 JIF quartile: Social Sciences, Interdisciplinary">SSCI Q1</span><span class="journal-year">2025</span></p><div><h3><a href="https://doi.org/10.1177/21582440251375206">Support mechanisms and vocational graduates’ transition to work</a></h3><p>How schools, employers and support services shape the move from vocational education into employment in Türkiye.</p></div></article>
     </div>
+    <p class="journal-rank-note">Quartiles are based on the 2025 Journal Impact Factor rankings (2026 JCR release).</p>
   </div>
 </section>
 <section class="wrap section" id="lab" aria-labelledby="lab-title">
