@@ -64,7 +64,7 @@ listing:
 </section>
 <section class="wrap section" id="lab" aria-labelledby="lab-title">
   <div class="lab-panel">
-    <div><p class="eyebrow">Explore the evidence</p><h2 id="lab-title">Data Lab</h2><p>Explore indicators on employment, workplace safety and the social economy.</p><a class="button lab-button" href="datalab.html">Open Data Lab</a></div>
+    <div><p class="eyebrow">Explore the evidence</p><h2 id="lab-title" style="color: inherit">Data Lab</h2><p>Explore indicators on employment, workplace safety and the social economy.</p><a class="button lab-button" href="datalab.html">Open Data Lab</a></div>
     <nav aria-label="Data Lab collections"><a href="labour-market.html">Labour market data</a><a href="occupational-accidents.html">Occupational accident data</a><a href="social-economy.html">Social economy data</a></nav>
   </div>
 </section>
