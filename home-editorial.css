@@ -30,7 +30,9 @@ body.editorial-home { padding-top:0 !important; margin:0; min-height:100vh; }
 .editorial-home .footer nav { display:flex; gap:.4rem 1.1rem; flex-wrap:wrap; }
 .editorial-home :is(.mast,.hero,.section,.footer) a:not(.button):not(.wordmark) { color:inherit; }
 .editorial-home :is(.mast,.hero,.section,.footer) a:not(.button):hover { color:var(--accent); }
+.editorial-home .lab-panel h2 { color:inherit; }
 .editorial-home .lab-panel nav a:hover { color:#ffcabd !important; }
+.editorial-home .lab-panel a:focus-visible { outline-color:#ffcabd; }
 
 .editorial-home .mast-tools { display:flex; align-items:center; gap:.6rem 1rem; }
 .editorial-home .search-slot:empty { display:none; }
