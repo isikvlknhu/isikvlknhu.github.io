@@ -1,0 +1,56 @@
+---
+title: "İşsizlik Oranının Ötesinde İşgücü Akımları"
+author: "Prof. Dr. Volkan Işık"
+date: 2026-12-14
+lang: tr
+categories:
+  - İşgücü Piyasası
+  - Sosyal Politika
+description: "Eurostat’ın 2026 ikinci ve üçüncü çeyrek verileriyle AB’de istihdam, işsizlik ve işgücü dışı statü arasındaki geçişler."
+homepage-title: "İşsizlik Oranının Ötesinde İşgücü Akımları"
+homepage-description: "Eurostat verileri, AB’de istihdam, işsizlik ve işgücü dışında olma arasındaki altı geçişi gösteriyor."
+homepage-image: "images/eurostat-isgucu-gecisleri-2026-c2-c3.jpg"
+homepage-image-alt: "Eurostat’ın AB’de 2026’nın ikinci ve üçüncü çeyrekleri arasındaki işgücü geçişleri grafiği"
+format: html
+---
+
+Avrupa Birliği’nde 2026’nın ikinci çeyreğinde işsiz olan 3,1 milyon kişi üçüncü çeyrekte istihdama geçti. Aynı başlangıç grubundan 3,2 milyon kişi işgücü dışına çıktı, 7,3 milyon kişi ise işsiz kalmaya devam etti. İşsiz sayısı azalırken bu iki çıkış yönü de azalışa katkıda bulunabilir. İstihdama geçişin ve işgücü dışına çıkışın sosyal politika açısından taşıdığı anlam ise farklıdır. [Eurostat’ın 11 Aralık 2026 tarihli duyurusu](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261211-2).
+
+## Stok ile akım arasındaki fark
+
+**Stok**, belirli bir dönemde bir statüde bulunan kişi sayısıdır. Örneğin bir çeyrekteki işsiz sayısı bir stok, bu sayının işgücü içindeki payı ise işsizlik oranıdır. İşgücü, istihdam edilenlerle işsizlerin toplamından oluşur. İşsizlerin işgücü dışına çıkması hem işsiz sayısını hem de işgücü büyüklüğünü etkiler. İşsizlerin istihdama geçişi ise diğer koşullar sabitken işsiz sayısını azaltır ve işgücünün toplam büyüklüğünü korur.
+
+**Akım**, iki gözlem arasında kişilerin hangi statüden hangi statüye geçtiğini ölçer. Benzer işsizlik oranlarına sahip iki dönemde işsizliğe giriş ve işsizlikten çıkış sayıları çok farklı olabilir. Örneğin işe girişler artarken işsizliğe girişler de artabilir. Stoktaki net değişim, bu karşı yönlü hareketlerin ne kadar büyük olduğunu tek başına gösteremez.
+
+## AB’de ikinci çeyrekten üçüncü çeyreğe altı geçiş
+
+Eurostat’ın Avrupa Birliği İşgücü Araştırması’na (EU-LFS) dayanan bu tahminleri, 15–74 yaş grubunu kapsıyor ve mevsim etkilerinden arındırılıyor. Tablodaki her yüzde, ilgili geçişi yapanların **ikinci çeyrekte aynı başlangıç statüsünde bulunanların tamamı** içindeki payıdır. Örneğin %22,5’in paydası ikinci çeyrekte işsiz olanlardır. [Eurostat’ın yöntem ve veri açıklaması](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Labour_market_flow_statistics_in_the_EU).
+
+![AB’de işgücü piyasası statüleri arasındaki geçişler, 2026 ikinci ve üçüncü çeyrekleri. Özgün grafik, Eurostat, 11 Aralık 2026 (`lfsi_long_q`).](../images/eurostat-isgucu-gecisleri-2026-c2-c3.jpg){fig-alt="Üç daire aynı statüde kalanları, altı ok statüler arasındaki geçişleri gösteriyor. Sayılar ve yönler metinde ve tabloda verilmiştir." fig-align="center" width="100%"}
+
+| İkinci çeyrekteki statü | Üçüncü çeyrekteki statü | Milyon kişi | Başlangıç grubundaki payı |
+|:---|:---|---:|---:|
+| İşsiz | İstihdamda | 3,1 | %22,5 |
+| İşsiz | İşgücü dışında | 3,2 | %23,9 |
+| İstihdamda | İşsiz | 2,5 | %1,2 |
+| İstihdamda | İşgücü dışında | 4,6 | %2,2 |
+| İşgücü dışında | İstihdamda | 4,3 | %3,8 |
+| İşgücü dışında | İşsiz | 4,2 | %3,7 |
+
+Grafikteki **oklar** bu altı geçişi gösteriyor. **Daireler** ise iki çeyrekte de aynı statüde gözlenenleri sayıyor. 201,6 milyon kişi istihdamda (%96,6), 7,3 milyon kişi işsiz (%53,6) ve 105,5 milyon kişi işgücü dışında (%92,5) kaldı. Bu yüzden bir statünün ikinci çeyrek stokunu geçiş tablosundan hesaplamak için dairedeki sayıyla o statüden çıkan iki oku toplamak gerekir. Üçüncü çeyrek stoku için dairedeki sayıya o statüye gelen iki ok eklenir. Örneğin ikinci çeyreğin işsiz stoku tablodaki yuvarlanmış sayılarla yaklaşık **13,6 milyon** kişidir (7,3 + 3,1 + 3,2). İki çeyrekte de istihdamda gözlenmek, aynı işverende çalışmaya devam etmeyi veya iki gözlem arasındaki günlerde kesintisiz istihdamı ölçmez. [Eurostat, Şekil 1 ve Tablo 1](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Labour_market_flow_statistics_in_the_EU).
+
+İstihdama iki yönden yaklaşık **7,4 milyon** kişi girerken istihdamdan yaklaşık **7,1 milyon** kişi çıktı. Karşı yönlü akımların her biri, yuvarlanmış değerlerden hesaplanan yaklaşık 0,3 milyonluk farktan çok daha büyüktür. Bu fark, geçiş tablosundaki kişi sayılarından hesaplanan net dengedir. Yeni açılan işlerin sayısını ölçmek için işyeri düzeyindeki iş yaratma ve kayıp verileri gerekir.
+
+## Sosyal politika açısından hangi göstergeler izlenmeli?
+
+İşsizlerin istihdama geçiş oranı, iş arayanların işe erişimini çeyrekler boyunca izlemek için bir başlangıç noktasıdır. İşsizlikte kalma oranıyla birlikte okunduğunda işe aracılık, beceri geliştirme ve gelir desteği politikaları için hangi grupların daha yakından incelenebileceğini gösterir. İstihdamın kalıcılığını ve niteliğini değerlendirmek için de daha uzun süreli izleme, sözleşme türü, çalışma süresi ve ücret gibi ek göstergeler gerekir.
+
+İşgücü dışından işsizliğe geçen 4,2 milyon kişi, ikinci gözlemde işsiz olarak sınıflandırıldığı için işgücüne katılmıştır. Bu akımın artması, istihdama girişler eşlik etmediğinde, diğer koşullar sabitken işsiz sayısını ve işsizlik oranını artırabilir. Ters yönde, işsizlerin işgücü dışına geçmesi işsizlik oranını düşürebilir. İşgücü dışında olma istatistiksel bir statüdür. Bu tablodan kişilerin neden işgücü dışına çıktığı veya geri döndüğü ve hangi politikanın geçişleri etkilediği belirlenemez.
+
+Türkiye açısından bu çerçeve, işsizlik oranının yanında istihdam oranını ve işgücüne katılım oranını birlikte izlemeye, veri elverdiğinde bunları statüler arasındaki geçişlerle tamamlamaya imkân verir. Bir Türkiye–AB karşılaştırmasında yaş aralığı, gözlem aralığı, statü tanımları ve mevsimsel düzeltme yöntemi uyumlu olmalıdır. Tek çeyrekten eğilim çıkarmak yerine, birkaç çeyreklik serileri ve örneklem yeterliyse cinsiyet, yaş ve eğitim kırılımlarını incelemek, toplulaştırılmış oranların arkasındaki farklılıkları daha görünür kılar.
+
+## Kaynaklar
+
+- Eurostat (11 Aralık 2026). [Labour market flows in Q3 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261211-2). Duyuru ve özgün grafik.
+- Eurostat. [Labour market flow statistics in the EU](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Labour_market_flow_statistics_in_the_EU). Geçişlerin tanımı, kapsamı ve hesaplanması.
+- Eurostat. [Labour market transitions – quarterly data (`lfsi_long_q`)](https://doi.org/10.2908/lfsi_long_q). Çeyreklik geçiş veri seti.
