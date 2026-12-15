@@ -51,7 +51,7 @@ listing:
   <article class="announcement-item">
     <p class="post-meta"><time datetime="2026-12-15">15 December 2026</time></p>
     <h3><a href="genc-sosyal.html#project-poster">GENÇ-SOSYAL awarded SAYE funding</a></h3>
-    <p class="announcement-copy">A five-university study on how undergraduates move from an interest in social entrepreneurship to being ready to act.</p>
+    <p class="announcement-copy">Led by Hacettepe University, the study will involve undergraduates at five universities in Türkiye. It will examine their intentions to pursue social entrepreneurship and how ready they are to act.</p>
   </article>
   <article class="announcement-item" lang="tr">
     <p class="post-meta"><time datetime="2026-10-18">18 Ekim 2026</time></p>

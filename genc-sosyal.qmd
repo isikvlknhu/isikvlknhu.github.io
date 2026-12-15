@@ -1,6 +1,6 @@
 ---
 title: "GENÇ-SOSYAL awarded SAYE funding"
-description: "A five-university study on social entrepreneurship among undergraduates in Türkiye."
+description: "A Hacettepe University-led study on social entrepreneurship among undergraduates at five universities in Türkiye."
 image: images/genc-sosyal-saye-2026.webp
 format: html
 ---
@@ -13,7 +13,7 @@ format: html
 
 GENÇ-SOSYAL was selected for funding under the 2026 Social Research Projects Call of the Institute for Social Research and Innovation (SAYE). It is one of nine Hacettepe University projects selected in the call.
 
-The project will compare undergraduates’ intentions to pursue social entrepreneurship, their readiness to act and the support they need across five universities in Türkiye. The findings will inform a six-module programme, which will be piloted to assess how it can be delivered in university settings.
+Hacettepe University will lead the study, with participants recruited from five universities in Türkiye. The study will compare undergraduates’ intentions to pursue social entrepreneurship, their readiness to act and the support they need. The findings will inform a six-module programme, which will be piloted to assess how it can be delivered in university settings.
 
 **Principal Investigator:** Assoc. Prof. M. Serhat Öztürk\
 **Project Coordinator:** Prof. Dr. Volkan Işık\
