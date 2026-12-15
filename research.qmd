@@ -18,105 +18,89 @@ Hacettepe University will lead the study, with participants recruited from five 
 
 ---
 
-### Hacettepe Üniversitesi BAP SÇP-2025-22118
+### Digital Career Centre: An AI-Supported Platform for Career Development, Planning and Management {#hacettepe-üniversitesi-bap-sçp-2025-22118}
 
-**Proje Türü:** Çağrılı
+**Role:** Researcher\
+**Funding:** Hacettepe University Scientific Research Projects (BAP), SÇP-2025-22118\
+**Project type:** Call-based project
 
-**Proje Rolü:** Araştırmacı
-
-**Proje Adı:** Dijital Kariyer Merkezi: Yapay Zeka Destekli Kariyer Geliştirme, Planlama ve Yönetimi Platformu
-
-**Amaç:** Hacettepe Üniversitesi öğrencileri ve mezunları için yapay zeka destekli, kişiselleştirilmiş ve sürdürülebilir bir dijital kariyer merkezi platformu geliştirmek; kariyer planlama, danışmanlık ve beceri geliştirme hizmetlerini tek çatı altında toplamak.
+The project aims to develop an AI-supported platform that brings career planning, counselling and skills development together for Hacettepe University students and graduates. The platform is designed to offer personalised support and to be maintained over time.
 :::
 
 ::: {.section-shell}
 ## 📊 Completed Projects
 
-### Üniversite Öğrencileri Araştırma Projeleri Destek Programı (2209/A)
+### Changes in Tourism Students’ Perceptions of and Attitudes towards the Industry after Internships {#üniversite-öğrencileri-araştırma-projeleri-destek-programı-2209a}
 
-**Proje Başlığı:** Staj Eğitimi Almış Turizm Öğrencilerinin Sektöre Yönelik Algı ve Tutumlarındaki Değişimin Analizi
-
-**Proje Yürütücüsü:** Yağmur ÖÇGÜNDER
-
-**Proje Ortakları:** Batuhan BARTAN, Bilge ALTUNBULAK ve Emirhan AKDENİZ
-
-**Danışman:** Doç. Dr. Volkan IŞIK
-
-**Proje Başlangıç ve Bitiş Tarihleri:** Nisan 2025 - Ocak 2026
+**Role:** Academic Supervisor (Assoc. Prof. Dr. Volkan Işık)\
+**Funding:** TÜBİTAK Undergraduate Students Research Projects Support Programme (2209-A)\
+**Student lead:** Yağmur Öçgünder\
+**Student team:** Batuhan Bartan, Bilge Altunbulak and Emirhan Akdeniz\
+**Dates:** April 2025 – January 2026
 
 ---
 
-### Üniversite Öğrencileri Araştırma Projeleri Destek Programı (2209/A)
+### Quality of Working Life in Tourism: A Comparison of Antalya and Ankara {#üniversite-öğrencileri-araştırma-projeleri-destek-programı-2209a-1}
 
-**Proje Başlığı:** Turizm Sektöründe Çalışma Hayatı Kalitesinin İncelenmesi: Antalya ve Ankara Mukayesesi Üzerinden Bir Değerlendirme
-
-**Proje Yürütücüsü:** Gülşen YILDIZ
-
-**Proje Ortakları:** Eylül Padır, Esma Nur Akçay ve Rümeysa Ayday
-
-**Danışman:** Doç. Dr. Volkan Işık
-
-**Proje Başlangıç ve Bitiş Tarihleri:** Nisan 2025 - Ocak 2026
+**Role:** Academic Supervisor (Assoc. Prof. Dr. Volkan Işık)\
+**Funding:** TÜBİTAK Undergraduate Students Research Projects Support Programme (2209-A)\
+**Student lead:** Gülşen Yıldız\
+**Student team:** Eylül Padır, Esma Nur Akçay and Rümeysa Ayday\
+**Dates:** April 2025 – January 2026
 
 ---
 
-### EU Project (İŞKUR)
+### EU Project on Migration and Long-Term Unemployment (İŞKUR) {#eu-project-işkur}
 
-**Role:** Senior Non-Key Expert
-
+**Role:** Senior Non-Key Expert\
 **Year:** 2024
 
-**Scope:** Training delivery on migrants and long-term unemployed; impact analysis.
+Delivered training on issues affecting migrants and the long-term unemployed, and analysed impact.
 
 ---
 
-### KfW and Ministry of Education (MEB)
+### KfW and Ministry of National Education Project (MEB) {#kfw-and-ministry-of-education-meb}
 
-**Role:** Senior Non-Key Expert
-
+**Role:** Senior Non-Key Expert\
 **Year:** 2024
 
-**Scope:** Interview design, fieldwork, analysis of findings, final report preparation.
+Designed interviews, conducted fieldwork, analysed the findings and prepared the final report.
 
 ---
 
-### EU Project (İŞKUR)
+### EU Project on Evidence-Based Employment Services (İŞKUR) {#eu-project-işkur-1}
 
-**Role:** Senior Non-Key Expert
+**Role:** Senior Non-Key Expert\
+**Dates:** 2022–2023
 
-**Year:** 2022 - 2023
-
-**Scope:** Research and reporting on evidence-based employment services for disadvantaged groups, especially migrants.
-
----
-
-### Eastern Anatolia Development Agency (DAKA)
-
-**Role:** Team Leader
-
-**Year:** 2019 - 2020
-
-**Scope:** Project for harmonization of vocational education and labour market in the TRB2 Region.
+Conducted research and prepared reports on evidence-based employment services for disadvantaged groups, particularly migrants.
 
 ---
 
-### EU Project (HAK-İŞ - MÜSİAD)
+### Aligning Vocational Education with Labour Market Needs in the TRB2 Region {#eastern-anatolia-development-agency-daka}
 
-**Role:** Junior / Senior Non-Key Expert
-
-**Year:** 2016 - 2017
-
-**Scope:** Training on labour law, OHS, social dialogue, industrial relations, productivity, innovation, and atypical work.
+**Role:** Team Leader\
+**Institution:** Eastern Anatolia Development Agency (DAKA)\
+**Dates:** 2019–2020
 
 ---
 
-### TÜBİTAK Project (Gazi University - İŞKUR)
+### EU Project on Labour Relations and Working Conditions (HAK-İŞ and MÜSİAD) {#eu-project-hak-iş---müsiad}
 
-**Role:** Project Scholar
+**Role:** Junior / Senior Non-Key Expert\
+**Dates:** 2016–2017
 
-**Year:** 2008 - 2011
+Delivered training on labour law, occupational health and safety, social dialogue, industrial relations, productivity, innovation and non-standard work.
 
-**Scope:** Labour market information collection, analysis, questionnaire design, and reporting.
+---
+
+### Labour Market Information and Analysis (TÜBİTAK) {#tübitak-project-gazi-university---işkur}
+
+**Role:** Project Scholar\
+**Institutions:** Gazi University and İŞKUR\
+**Dates:** 2008–2011
+
+Collected and analysed labour market information, designed questionnaires and prepared reports.
 :::
 
 ::: {.section-shell}
