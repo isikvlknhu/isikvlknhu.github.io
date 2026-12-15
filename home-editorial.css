@@ -51,3 +51,5 @@ body.editorial-home { padding-top:0 !important; margin:0; min-height:100vh; }
 .editorial-home .home-announcements .announcement-item { border-top: 1px solid var(--line); padding-top: 1rem; }
 .editorial-home .announcement-item h3 a { text-decoration: underline; text-decoration-thickness: 1px; }
 .editorial-home .announcement-copy { margin: .48rem 0 0; color: var(--muted); max-width: 68ch; }
+
+.editorial-home .home-announcements .announcement-item + .announcement-item { margin-top: 1rem; }

@@ -10,7 +10,10 @@ format:
     css: [fonts/fonts.css, styles.css, academic.css, home-editorial.css]
 listing:
   - id: recent-posts
-    contents: blog
+    contents:
+      - "blog/*.qmd"
+      - "!blog/sosyal-politika-odulleri-2026.qmd"
+      - "!blog/cahspar-kurulus-duyurusu.qmd"
     sort: "date desc"
     type: custom
     template: _includes/editorial-home-blog.ejs.md
@@ -49,6 +52,16 @@ listing:
     <p class="post-meta"><time datetime="2026-12-15">15 December 2026</time></p>
     <h3><a href="genc-sosyal.html#project-poster">GENÇ-SOSYAL awarded SAYE funding</a></h3>
     <p class="announcement-copy">A five-university study on how undergraduates move from an interest in social entrepreneurship to being ready to act.</p>
+  </article>
+  <article class="announcement-item" lang="tr">
+    <p class="post-meta"><time datetime="2026-10-18">18 Ekim 2026</time></p>
+    <h3><a href="blog/sosyal-politika-odulleri-2026.html">2026 Sosyal Politika Ödülleri’nde En İyi Makale Ödülü</a></h3>
+    <p class="announcement-copy">Mesleki eğitimden işgücü piyasasına geçişi inceleyen ortak çalışma ödüle layık görüldü.</p>
+  </article>
+  <article class="announcement-item" lang="tr">
+    <p class="post-meta"><time datetime="2026-09-11">11 Eylül 2026</time></p>
+    <h3><a href="blog/cahspar-kurulus-duyurusu.html">Çalışma Hayatı ve Sosyal Politika Araştırmaları Derneğimiz Kuruldu</a></h3>
+    <p class="announcement-copy">Çalışma Hayatı ve Sosyal Politika Araştırmaları Derneği’nin kuruluş işlemleri tamamlandı.</p>
   </article>
 </section>
 <section class="research wrap section" id="research" aria-labelledby="research-title">
