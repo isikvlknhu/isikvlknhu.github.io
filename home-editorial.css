@@ -45,3 +45,9 @@ body.editorial-home { padding-top:0 !important; margin:0; min-height:100vh; }
 /* Keep index badges together when the journal name wraps. */
 .editorial-home .journal-index{display:inline-block;vertical-align:.1em;white-space:nowrap;margin-inline-start:.25em;padding:.12em .42em;border:1px solid #bd8e81;border-radius:3px;background:#f7ece6;color:var(--accent);font-size:.75em;font-weight:700;line-height:1.25}
 .editorial-home .journal-rank-note{margin:.8rem 0 0;color:var(--muted);font-size:.77rem;line-height:1.5}
+
+/* Research announcements */
+.editorial-home .home-announcements { border-top: 1px solid var(--line); }
+.editorial-home .home-announcements .announcement-item { border-top: 1px solid var(--line); padding-top: 1rem; }
+.editorial-home .announcement-item h3 a { text-decoration: underline; text-decoration-thickness: 1px; }
+.editorial-home .announcement-copy { margin: .48rem 0 0; color: var(--muted); max-width: 68ch; }
