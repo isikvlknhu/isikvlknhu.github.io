@@ -16,7 +16,9 @@ body.editorial-home { padding-top:0 !important; margin:0; min-height:100vh; }
 .editorial-home #title-block-header { display:none; }
 .editorial-home #quarto-content,
 .editorial-home #quarto-document-content {
-  display:block; margin:0 !important; padding:0 !important; width:100%; max-width:none;
+  display:block; margin:0 !important; padding:0 !important; width:100%;
+  /* Override the shared Quarto content cap; the inner wraps control line length. */
+  max-width:none !important;
 }
 .editorial-home :is(h1,h2,h3,p,figure,ul.profiles) { margin-block:0; }
 .editorial-home .hero h1 { margin:.8rem 0 1rem; }
@@ -53,3 +55,8 @@ body.editorial-home { padding-top:0 !important; margin:0; min-height:100vh; }
 .editorial-home .announcement-copy { margin: .48rem 0 0; color: var(--muted); max-width: 68ch; }
 
 .editorial-home .home-announcements .announcement-item + .announcement-item { margin-top: 1rem; }
+
+/* Give the editorial grid more room on wide displays without stretching text. */
+@media (min-width: 1440px) {
+  .editorial-home .wrap { width: min(100% - 96px, clamp(1168px, 78vw, 1360px)); }
+}
