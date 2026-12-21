@@ -2,9 +2,12 @@
 title: "Blog"
 lang: tr
 body-classes: blog-archive-page
+css: blog.css
 listing:
   id: blog-archive
   contents: blog
+  exclude:
+    categories: Duyuru
   sort: "date desc"
   type: custom
   template: _includes/home-blog.ejs.md
@@ -19,6 +22,8 @@ listing:
 ---
 
 Sosyal girişimcilik, sosyal politika, emek piyasaları ve akademik çalışmalar üzerine notlarım.
+
+[Duyurulara git →](duyurular.qmd){.archive-switch}
 
 ::: {#blog-archive}
 :::

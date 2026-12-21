@@ -4,6 +4,7 @@ author: "Prof. Dr. Volkan Işık"
 date: 2026-12-14
 lang: tr
 categories:
+  - Blog
   - İşgücü Piyasası
   - Sosyal Politika
 description: "Eurostat’ın 2026 ikinci ve üçüncü çeyrek verileriyle AB’de istihdam, işsizlik ve işgücü dışı statü arasındaki geçişler."

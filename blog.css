@@ -1,0 +1,213 @@
+body:is(.blog-article, .blog-archive-page) {
+  background: white;
+  --blog-rule: 1px solid var(--academic-line);
+  --blog-gold: #b79954;
+}
+body.blog-article #quarto-document-content {
+  max-width: 1010px !important;
+  display: flow-root;
+}
+body:is(.blog-article, .blog-archive-page) #title-block-header {
+  margin: clamp(1.8rem, 4vw, 3rem) 0 1.6rem;
+  padding-bottom: 1.4rem;
+  border-bottom: var(--blog-rule);
+}
+body:is(.blog-article, .blog-archive-page) #title-block-header .title,
+body.blog-article main :is(h2,h3),
+body.blog-archive-page main .home-blog-post .home-blog-title {
+  max-width: none;
+  color: var(--academic-ink);
+  font: 400 clamp(1.9rem, 3.2vw, 2.55rem)/1.15 Georgia, serif;
+  letter-spacing: -.032em;
+  text-wrap: balance;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.blog-article .quarto-title {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.blog-article #title-block-header .quarto-categories {
+  order: -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem 1rem;
+  margin: 0;
+  padding: 0;
+}
+.blog-article .quarto-categories::before, .blog-archive-page .home-blog-meta::before {
+  content: "";
+  width: 2rem;
+  height: 2px;
+  background: var(--blog-gold);
+  align-self: center;
+}
+.blog-article #title-block-header .quarto-category,
+.blog-archive-page .home-blog-meta .home-blog-topic {
+  color: var(--academic-accent);
+  opacity: 1;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: 600 .78rem/1.45 var(--academic-ui);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.blog-article #title-block-header .description {
+  padding-top: .65rem;
+  font-size: 1.05rem;
+  color: var(--academic-muted);
+}
+.blog-article #title-block-header .quarto-title-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.6rem;
+  margin-top: 1.1rem;
+}
+.blog-article .quarto-title-meta > div {
+  display: flex;
+  align-items: baseline;
+  gap: .5rem;
+}
+.blog-article #title-block-header .quarto-title-meta :is(.quarto-title-meta-heading, .quarto-title-meta-contents, p) {
+  font-size: .85rem;
+  text-transform: none;
+  margin: 0;
+  color: var(--academic-muted);
+}
+.blog-article #title-block-header .quarto-title-meta .quarto-title-meta-heading {
+  color: var(--academic-accent);
+  font-weight: 600;
+  opacity: 1;
+}
+body.blog-article main :is(p,li) {
+  color: #344859;
+  line-height: 1.78;
+  overflow-wrap: anywhere;
+}
+body.blog-article main h2 {
+  font-size: clamp(1.55rem, 2.7vw, 2rem);
+  margin: 2.2rem 0 1rem;
+}
+body.blog-article main h3 {
+  font-size: 1.35rem;
+  margin: 1.6rem 0 .7rem;
+}
+.blog-article main a:not(.anchorjs-link) {
+  color: var(--academic-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+}
+.blog-article main a:hover { color: var(--academic-deep); }
+.blog-article .article-photo {
+  float: right;
+  width: min(30%, 220px);
+  margin: .35rem 0 1.2rem clamp(1.4rem, 3vw, 2rem);
+}
+.blog-article .article-photo :is(.quarto-figure,figure,p,img) {
+  display: block;
+  margin: 0;
+  width: 100%;
+  height: auto;
+}
+.article-photo img { box-shadow: 7px 7px #e4e6dc; }
+.blog-article main > .quarto-figure {
+  margin: 1.8rem auto;
+  max-width: 100%;
+}
+.blog-article main > .quarto-figure figure { width: 100%; }
+.blog-article main > .quarto-figure img {
+  width: 100% !important;
+  max-width: 100%;
+  height: auto;
+}
+.blog-article figcaption {
+  text-align: left;
+  color: var(--academic-muted);
+  border-left: 2px solid var(--blog-gold);
+  padding-left: .9rem;
+}
+.blog-article main table { font-size: .94rem; }
+.blog-article main thead th {
+  background: var(--academic-soft);
+  color: var(--academic-deep);
+}
+.blog-article .share-buttons :is(a,button) {
+  border: 1px solid var(--academic-accent);
+  border-radius: 4px;
+  background: white;
+  color: var(--academic-accent) !important;
+  font-weight: 550;
+  min-height: 44px;
+}
+.blog-article .share-buttons :is(a,button):hover {
+  background: var(--academic-accent);
+  color: white !important;
+}
+body.blog-archive-page #title-block-header .title { font-size: clamp(2.8rem, 5vw, 3.6rem); }
+.blog-archive-page .listing-actions-group { justify-content: flex-start; }
+.blog-archive-page .listing-actions-group .quarto-listing-filter {
+  width: 100%;
+  max-width: 22rem;
+  margin: 0;
+}
+.blog-archive-page .quarto-listing-filter input { min-height: 44px; font-size: 1rem; }
+.blog-archive-page .home-blog-grid {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 1.5rem;
+}
+.blog-archive-page .home-blog-post {
+  background: var(--academic-soft);
+  border: 0;
+  border-top: 3px solid var(--academic-accent);
+  border-radius: 0;
+}
+.blog-archive-page .home-blog-featured { grid-area: auto / 1 / auto / -1; }
+.blog-archive-page .home-blog-featured .home-blog-link {
+  flex-direction: row-reverse;
+  align-items: center;
+}
+.blog-archive-page .home-blog-image {
+  width: 38%;
+  margin: 1rem;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+body.blog-archive-page main .home-blog-post .home-blog-title {
+  font-size: 1.45rem;
+  line-height: 1.24;
+  margin-bottom: .8rem;
+  text-wrap: pretty;
+}
+body.blog-archive-page main .home-blog-featured .home-blog-title { font-size: 1.9rem; }
+.blog-archive-page .home-blog-arrow { color: var(--academic-accent); }
+.blog-archive-page .home-blog-meta { margin-bottom: 1rem; }
+@media (max-width: 760px) {
+  .blog-archive-page .home-blog-grid { grid-template-columns: minmax(0,1fr); }
+  .blog-archive-page .home-blog-featured .home-blog-link { flex-direction: column; }
+  .blog-archive-page .home-blog-image { width: calc(100% - 2rem); margin-bottom: 0; }
+  .blog-article main table { display: block; overflow-x: auto; }
+}
+@media (max-width: 590px) {
+  .blog-article .article-photo { width: 35%; margin: .4rem 0 .9rem 1rem; }
+  body.blog-article #title-block-header .title { text-wrap: pretty; font-size: 1.65rem; }
+  .blog-article .quarto-title-meta > div { flex-wrap: wrap; }
+}
+.blog-archive-page main .archive-switch {
+  color: var(--academic-accent);
+  font-weight: 550;
+  text-underline-offset: .2em;
+}
+#listing-announcements-archive .home-blog-featured {
+  grid-column: auto;
+}
+body.blog-archive-page main #listing-announcements-archive .home-blog-title {
+  font-size: 1.45rem;
+}
+#listing-announcements-archive .home-blog-post {
+  border-top-color: var(--blog-gold);
+}

@@ -2,6 +2,7 @@
 title: "İspanya’da Sosyal Ekonomide Yeni Yasa/Yeni Dönem: Ley 1/2026 Ne Getiriyor?"
 date: 2026-04-09
 categories:
+  - Blog
   - Sosyal Girişimcilik
 description: "İspanya’nın sosyal ekonomi yasasını güncelleyen Ley 1/2026’nın getirdiği başlıca değişiklikler."
 format: html

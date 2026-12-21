@@ -41,6 +41,8 @@ website:
         menu:
           - href: blog.qmd
             text: Blog
+          - href: duyurular.qmd
+            text: Duyurular
           - href: podcasts.qmd
             text: Podcasts
           - href: events.qmd

@@ -2,6 +2,8 @@
 title: "GENÇ-SOSYAL awarded SAYE funding"
 description: "A Hacettepe University-led study on social entrepreneurship among undergraduates at five universities in Türkiye."
 image: images/genc-sosyal-saye-2026.webp
+date: 2026-12-15
+categories: [Duyuru]
 format: html
 ---
 

@@ -2,6 +2,7 @@
 title: "İş Sağlığı ve Güvenliğinde Küresel Görünüm: İlerleme Var, Ama Yeterli mi?"
 date: 2026-04-08
 categories:
+  - Blog
   - İş Sağlığı ve Güvenliği
 description: "A Global Snapshot of Workplace Safety"
 format: html

@@ -2,7 +2,7 @@
 title: "Çalışma Hayatı ve Sosyal Politika Araştırmaları Derneğimiz Kuruldu"
 date: 2026-09-11
 categories:
-  - Sosyal Politika
+  - Duyuru
 description: "Çalışma Hayatı ve Sosyal Politika Araştırmaları Derneği’nin kuruluş işlemleri tamamlandı."
 format: html
 ---

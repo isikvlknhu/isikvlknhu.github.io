@@ -2,6 +2,7 @@
 title: "İspanya’da Sosyal Girişimcilik: Güçlü Bir Ekosistemin İçinden Gözlemlerim"
 date: 2026-04-07
 categories:
+  - Blog
   - Sosyal Girişimcilik
 description: "2024 Haziran–Eylül döneminde İspanya’da yürüttüğüm gözlem ve değerlendirmeler ışığında sosyal girişimcilik ekosistemine dair notlar."
 format: html

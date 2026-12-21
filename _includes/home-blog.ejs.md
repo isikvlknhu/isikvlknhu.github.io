@@ -6,7 +6,7 @@
   const title = item["homepage-title"] || item.title;
   const description = item["homepage-description"] || item.description;
   const categories = item.categories || [];
-  const category = categories[0];
+  const category = categories[0] === "Blog" ? categories.slice(0, 2).join(" · ") : categories[0];
   const titleId = `home-blog-post-${index + 1}`;
   const heading = templateParams?.archive ? "h2" : "h3";
 %>

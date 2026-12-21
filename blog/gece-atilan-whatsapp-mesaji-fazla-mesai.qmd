@@ -2,6 +2,7 @@
 title: "Gece Atılan WhatsApp Mesajı Artık Fazla Mesai Sayılabilir"
 date: 2026-05-21
 categories:
+  - Blog
   - İş Hukuku
   - Çalışma Hayatı
   - Dijital Emek

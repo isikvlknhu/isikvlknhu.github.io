@@ -1,0 +1,28 @@
+---
+title: "Duyurular"
+lang: tr
+body-classes: blog-archive-page
+css: blog.css
+listing:
+  id: announcements-archive
+  contents:
+    - "blog/*.qmd"
+    - "genc-sosyal.qmd"
+  include:
+    categories: Duyuru
+  sort: "date desc"
+  type: custom
+  template: _includes/home-blog.ejs.md
+  template-params:
+    archive: true
+  fields: [title, date, categories, description]
+  sort-ui: false
+  filter-ui: true
+---
+
+Araştırma projeleri, ödüller, yayınlar ve akademik çalışmalarla ilgili duyurular.
+
+[Blog yazılarına git →](blog.qmd){.archive-switch}
+
+::: {#announcements-archive}
+:::
