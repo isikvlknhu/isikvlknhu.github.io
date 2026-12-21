@@ -1,5 +1,7 @@
 ---
 title: "Prof. Dr. Volkan Işık’ın ilk yazarı olduğu ortak çalışma, 2026 Sosyal Politika Ödülleri kapsamında Makale Kategorisinde En İyi Makale Ödülü’ne layık görüldü."
+title-en: "Best Article Award at the 2026 Social Policy Awards"
+description-en: "The award recognises a joint study of how vocational high school graduates move from education into employment."
 date: 2026-10-18
 categories:
   - Duyuru

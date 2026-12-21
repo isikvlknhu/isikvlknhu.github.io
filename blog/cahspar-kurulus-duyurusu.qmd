@@ -1,5 +1,7 @@
 ---
 title: "Çalışma Hayatı ve Sosyal Politika Araştırmaları Derneğimiz Kuruldu"
+title-en: "New association for research on working life and social policy"
+description-en: "The Association for Research on Working Life and Social Policy (ÇAHSPAR) was formally established on 11 September 2026."
 date: 2026-09-11
 categories:
   - Duyuru

@@ -1,6 +1,6 @@
 ---
-title: "Duyurular"
-lang: tr
+title: "Announcements"
+lang: en
 body-classes: blog-archive-page
 css: blog.css
 listing:
@@ -15,14 +15,15 @@ listing:
   template: _includes/home-blog.ejs.md
   template-params:
     archive: true
+    announcements: true
   fields: [title, date, categories, description]
   sort-ui: false
   filter-ui: true
 ---
 
-Araştırma projeleri, ödüller, yayınlar ve akademik çalışmalarla ilgili duyurular.
+News about research projects, awards, publications and academic activities.
 
-[Blog yazılarına git →](blog.qmd){.archive-switch}
+[Browse the blog →](blog.qmd){.archive-switch}
 
 ::: {#announcements-archive}
 :::

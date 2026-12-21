@@ -42,7 +42,7 @@ website:
           - href: blog.qmd
             text: Blog
           - href: duyurular.qmd
-            text: Duyurular
+            text: Announcements
           - href: podcasts.qmd
             text: Podcasts
           - href: events.qmd
