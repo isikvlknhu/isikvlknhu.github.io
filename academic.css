@@ -1,13 +1,13 @@
 :root {
-  --academic-paper: #f8f7f3;
+  --academic-paper: #f7f7f2;
   --academic-white: #ffffff;
-  --academic-ink: #111e2d;
+  --academic-ink: #102a43;
   --academic-muted: #4e5c69;
-  --academic-green: #162737;
-  --academic-deep: #162737;
-  --academic-line: #d6d4cb;
-  --academic-soft: #f0eee7;
-  --academic-accent: #81352b;
+  --academic-green: #102a43;
+  --academic-deep: #102a43;
+  --academic-line: #d6dfdf;
+  --academic-soft: #f1f6f5;
+  --academic-accent: #086961;
   --academic-ui: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --academic-display: "Source Serif 4", Georgia, serif;
   --academic-page-title: clamp(2.35rem, 4.3vw, 3.6rem);
@@ -39,7 +39,7 @@ picture img, main img { max-width: 100%; }
 img:hover { transform: none; }
 
 #quarto-header .navbar {
-  background: var(--academic-paper);
+  background: var(--academic-deep);
   border-bottom: 1px solid var(--academic-line);
   backdrop-filter: none;
 }
@@ -64,13 +64,13 @@ img:hover { transform: none; }
   padding-block-end: .24rem;
 }
 #quarto-header .navbar-brand .navbar-title::after {
-  content: "";
-  position: absolute;
-  inset-inline-start: 0;
-  inset-block-end: 0;
-  inline-size: 100%;
-  block-size: 1px;
-  background: var(--academic-accent);
+  content: "LAB";
+  color: #e5c585;
+  font: 600 .7rem var(--academic-ui);
+  letter-spacing: .18em;
+  border-left: 1px solid #789;
+  padding-left: .65rem;
+  margin-left: .65rem;
 }
 #quarto-header .navbar-nav { gap: clamp(.25rem, 1vw, .9rem); }
 #quarto-header :is(.nav-link, .dropdown-item) {
@@ -84,7 +84,9 @@ img:hover { transform: none; }
 #quarto-header .dropdown-menu { background: var(--academic-white); border-color: var(--academic-line); }
 #quarto-header .dropdown-item:active { background: var(--academic-soft); }
 #quarto-header .navbar-toggler { border-color: var(--academic-line); }
-#quarto-header .aa-DetachedSearchButton { color: var(--academic-green); }
+#quarto-header .navbar :is(.navbar-brand, .nav-link, .aa-DetachedSearchButton) { color: white; }
+#quarto-header .navbar :is(.navbar-brand, .nav-link, .aa-DetachedSearchButton):hover { color: #e5c585; }
+#quarto-header .navbar :focus-visible { outline-color: #e5c585; }
 
 #title-block-header {
   margin: clamp(1.75rem, 4vw, 3rem) 0 clamp(1.35rem, 3vw, 2.2rem);
@@ -440,14 +442,15 @@ th { background-color: var(--academic-green); }
   position: relative;
   width: 1.15rem;
   height: .78rem;
+  color: white;
   background: none;
-  border-block: 2px solid var(--academic-ink);
+  border-block: 2px solid currentColor;
 }
 #quarto-header .navbar-toggler-icon::after {
   content: "";
   position: absolute;
   inset: calc(50% - 1px) 0 auto;
-  border-top: 2px solid var(--academic-ink);
+  border-top: 2px solid currentColor;
 }
 
 
@@ -511,23 +514,13 @@ footer.footer .nav-footer {
   padding-inline: clamp(20px, 5vw, 48px);
 }
 #quarto-header .navbar-brand {
-  font: 700 1.44rem/1.08 var(--academic-display);
+  font: 400 1.42rem/1.08 Georgia, serif;
   letter-spacing: normal;
 }
 #quarto-header .navbar-brand .navbar-title { display:block; padding:0; }
-#quarto-header .navbar-brand .navbar-title::after {
-  content: "Academic website";
-  position: static;
-  display: block;
-  inline-size: auto;
-  block-size: auto;
-  margin-top: 5px;
-  background: transparent;
-  color: var(--academic-muted);
-  font: 600 .78rem/1.4 var(--academic-ui);
-}
+#quarto-header #quarto-search .aa-DetachedSearchButtonIcon { color: white; }
 #quarto-header :is(.nav-link, .dropdown-item) { font-weight: 620; }
-#quarto-header .nav-link.active { text-decoration-color: var(--academic-accent); }
+#quarto-header .nav-link.active { text-decoration-color: #e5c585; }
 #quarto-header .dropdown-menu { border-radius: 0; }
 body:not(.editorial-home) #title-block-header {
   margin-top: clamp(2.25rem, 4.8vw, 4.25rem);
