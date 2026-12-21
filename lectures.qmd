@@ -40,11 +40,11 @@ format:
     </table>
   </section>
 
-  <aside class="teaching-advising" aria-labelledby="danismanlik">
+  <section class="teaching-advising" aria-labelledby="danismanlik">
     <h2 id="danismanlik">Danışmanlık saatleri</h2>
     <p class="teaching-advising-time"><strong>Çarşamba</strong><br><span>09:00–11:00</span></p>
     <a href="mailto:volkani@hacettepe.edu.tr">E-posta gönder <span aria-hidden="true">↗</span></a>
-  </aside>
+  </section>
 </div>
 
 <section class="teaching-courses" aria-labelledby="dersler">
