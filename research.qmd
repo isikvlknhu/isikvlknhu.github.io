@@ -1,120 +1,165 @@
 ---
 title: "Research"
-format: html
+body-classes: research-page
+format:
+  html:
+    css: [fonts/fonts.css, styles.css, academic.css, research.css]
 ---
 
-::: {.section-shell}
-## 🔬 Active Research Projects
+<nav class="research-nav" aria-label="Research sections">
+<a href="#active-projects">Active Projects</a>
+<a href="#research-themes">Research Themes</a>
+<a href="#completed-projects">Completed Projects</a>
+</nav>
+
+## Active Research Projects {#active-projects}
+
+:::: {.project-grid}
+::: {.active-project}
+[Project Coordinator]{.project-role}
 
 ### GENÇ-SOSYAL: Developing Social Entrepreneurship among University Students {#genc-sosyal}
 
-**Role:** Project Coordinator\
+Hacettepe University will lead the study, with participants recruited from five universities in Türkiye. The study will compare undergraduates’ intentions to pursue social entrepreneurship, their readiness to act and the support they need. The findings will inform a six-module programme, which will be piloted to assess how it can be delivered in university settings.
+
 **Principal Investigator:** Assoc. Prof. M. Serhat Öztürk\
 **Funding:** SAYE 2026 Social Research Projects Call, selected for funding
 
-Hacettepe University will lead the study, with participants recruited from five universities in Türkiye. The study will compare undergraduates’ intentions to pursue social entrepreneurship, their readiness to act and the support they need. The findings will inform a six-module programme, which will be piloted to assess how it can be delivered in university settings.
+[Visit the GENÇ-SOSYAL project page](https://sosyaletkilab.hacettepe.edu.tr/genc-sosyal.html#surec){.poster-link}
 
 [View the project poster and overview](genc-sosyal.qmd)
+:::
 
----
+::: {.active-project}
+[Researcher]{.project-role}
 
 ### Digital Career Centre: An AI-Supported Platform for Career Development, Planning and Management {#hacettepe-üniversitesi-bap-sçp-2025-22118}
 
-**Role:** Researcher\
+The project aims to develop an AI-supported platform that brings career planning, counselling and skills development together for Hacettepe University students and graduates. The platform is designed to offer personalised support and to be maintained over time.
+
 **Funding:** Hacettepe University Scientific Research Projects (BAP), SÇP-2025-22118\
 **Project type:** Call-based project
+:::
+::::
 
-The project aims to develop an AI-supported platform that brings career planning, counselling and skills development together for Hacettepe University students and graduates. The platform is designed to offer personalised support and to be maintained over time.
+## Research Themes {#research-themes}
+
+:::: {.theme-grid}
+::: {.research-theme}
+### Labour Economics {#labour-economics}
+
+I study entry into employment, vocational education and training, and the ways institutions support workers through labour market transitions.
 :::
 
-::: {.section-shell}
-## 📊 Completed Projects
+::: {.research-theme}
+### Social Policy {#social-policy}
 
+My work on job quality, informality and occupational health and safety examines how working conditions vary across sectors and places.
+:::
+
+::: {.research-theme}
+### Social Economy {#social-economy}
+
+I study how cooperatives and social enterprises operate, and how data and public policy can make their contribution to employment easier to assess.
+:::
+::::
+
+## Completed Projects {#completed-projects}
+
+:::: {.archive-entry}
+[April 2025 – January 2026]{.project-date}
+
+::: {.archive-copy}
 ### Changes in Tourism Students’ Perceptions of and Attitudes towards the Industry after Internships {#üniversite-öğrencileri-araştırma-projeleri-destek-programı-2209a}
 
 **Role:** Academic Supervisor (Assoc. Prof. Dr. Volkan Işık)\
 **Funding:** TÜBİTAK Undergraduate Students Research Projects Support Programme (2209-A)\
 **Student lead:** Yağmur Öçgünder\
-**Student team:** Batuhan Bartan, Bilge Altunbulak and Emirhan Akdeniz\
-**Dates:** April 2025 – January 2026
+**Student team:** Batuhan Bartan, Bilge Altunbulak and Emirhan Akdeniz
+:::
+::::
 
----
+:::: {.archive-entry}
+[April 2025 – January 2026]{.project-date}
 
+::: {.archive-copy}
 ### Quality of Working Life in Tourism: A Comparison of Antalya and Ankara {#üniversite-öğrencileri-araştırma-projeleri-destek-programı-2209a-1}
 
 **Role:** Academic Supervisor (Assoc. Prof. Dr. Volkan Işık)\
 **Funding:** TÜBİTAK Undergraduate Students Research Projects Support Programme (2209-A)\
 **Student lead:** Gülşen Yıldız\
-**Student team:** Eylül Padır, Esma Nur Akçay and Rümeysa Ayday\
-**Dates:** April 2025 – January 2026
+**Student team:** Eylül Padır, Esma Nur Akçay and Rümeysa Ayday
+:::
+::::
 
----
+:::: {.archive-entry}
+[2024]{.project-date}
 
+::: {.archive-copy}
 ### EU Project on Migration and Long-Term Unemployment (İŞKUR) {#eu-project-işkur}
 
-**Role:** Senior Non-Key Expert\
-**Year:** 2024
+**Role:** Senior Non-Key Expert
 
 Delivered training on issues affecting migrants and the long-term unemployed, and analysed impact.
+:::
+::::
 
----
+:::: {.archive-entry}
+[2024]{.project-date}
 
+::: {.archive-copy}
 ### KfW and Ministry of National Education Project (MEB) {#kfw-and-ministry-of-education-meb}
 
-**Role:** Senior Non-Key Expert\
-**Year:** 2024
+**Role:** Senior Non-Key Expert
 
 Designed interviews, conducted fieldwork, analysed the findings and prepared the final report.
+:::
+::::
 
----
+:::: {.archive-entry}
+[2022–2023]{.project-date}
 
+::: {.archive-copy}
 ### EU Project on Evidence-Based Employment Services (İŞKUR) {#eu-project-işkur-1}
 
-**Role:** Senior Non-Key Expert\
-**Dates:** 2022–2023
+**Role:** Senior Non-Key Expert
 
 Conducted research and prepared reports on evidence-based employment services for disadvantaged groups, particularly migrants.
+:::
+::::
 
----
+:::: {.archive-entry}
+[2019–2020]{.project-date}
 
+::: {.archive-copy}
 ### Aligning Vocational Education with Labour Market Needs in the TRB2 Region {#eastern-anatolia-development-agency-daka}
 
 **Role:** Team Leader\
-**Institution:** Eastern Anatolia Development Agency (DAKA)\
-**Dates:** 2019–2020
+**Institution:** Eastern Anatolia Development Agency (DAKA)
+:::
+::::
 
----
+:::: {.archive-entry}
+[2016–2017]{.project-date}
 
+::: {.archive-copy}
 ### EU Project on Labour Relations and Working Conditions (HAK-İŞ and MÜSİAD) {#eu-project-hak-iş---müsiad}
 
-**Role:** Junior / Senior Non-Key Expert\
-**Dates:** 2016–2017
+**Role:** Junior / Senior Non-Key Expert
 
 Delivered training on labour law, occupational health and safety, social dialogue, industrial relations, productivity, innovation and non-standard work.
+:::
+::::
 
----
+:::: {.archive-entry}
+[2008–2011]{.project-date}
 
+::: {.archive-copy}
 ### Labour Market Information and Analysis (TÜBİTAK) {#tübitak-project-gazi-university---işkur}
 
 **Role:** Project Scholar\
-**Institutions:** Gazi University and İŞKUR\
-**Dates:** 2008–2011
+**Institutions:** Gazi University and İŞKUR
 
 Collected and analysed labour market information, designed questionnaires and prepared reports.
 :::
-
-::: {.section-shell}
-## Research themes
-
-### Labour Economics {#labour-economics}
-
-I study entry into employment, vocational education and training, and the ways institutions support workers through labour market transitions.
-
-### Social Policy {#social-policy}
-
-My work on job quality, informality and occupational health and safety examines how working conditions vary across sectors and places.
-
-### Social Economy {#social-economy}
-
-I study how cooperatives and social enterprises operate, and how data and public policy can make their contribution to employment easier to assess.
-:::
+::::
